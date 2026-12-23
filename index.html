@@ -14,40 +14,72 @@
   <div id="siteHeader"></div>
 
   <main id="main">
-    <!-- 序厅主视觉：宣纸、淡墨梅枝与项目名 -->
-    <section class="hero" aria-labelledby="heroTitle">
-      <div class="hero__inner shell">
-        <div class="hero__copy">
-          <p class="eyebrow reveal" data-i18n="index.heroEyebrow">卷一 · 序厅</p>
-          <h1 class="hero__title reveal" id="heroTitle">
-            <span class="hero__title-main" data-i18n="index.heroTitle">墨脉梅痕</span>
-            <span class="hero__title-latin" data-i18n="index.heroLatin">INKLINE BLOSSOMS</span>
-          </h1>
-          <p class="hero__lead reveal" data-i18n="index.heroLead">二十五位书家，一百零七条述及，七簇交游。循一枝墨梅，读古人如何被彼此反复提起。</p>
-          <div class="hero__actions reveal">
-            <a class="btn btn--primary" id="heroStart" href="#choose">
-              <span data-i18n="index.start">开始观展</span><span class="btn__arrow" aria-hidden="true">→</span>
-            </a>
-            <a class="text-link" href="#aboutName" data-i18n="index.aboutName">何谓“墨脉梅痕”</a>
+    <!-- 序厅主视觉：梅园序曲。远景 → 花瓣落池 → 推镜案前 → 抽出毛笔 -->
+    <section class="hero hero--garden" id="garden" aria-labelledby="heroTitle" data-garden>
+      <div class="garden" data-garden-scene>
+        <div class="garden__viewport" data-garden-viewport>
+          <div class="garden__tilt" data-garden-tilt>
+            <div class="garden__camera" data-garden-camera>
+              <img class="garden__img" src="assets/img/momei-court.jpg" width="1206" height="620" alt="" draggable="false" fetchpriority="high">
+              <canvas class="garden__petals" data-garden-petals aria-hidden="true"></canvas>
+            </div>
           </div>
-          <dl class="hero__stats reveal" aria-label="项目数据" data-i18n-aria-label="index.statsAria">
-            <div><dt data-i18n="index.statCalligraphers">书家</dt><dd>25</dd></div>
-            <div><dt data-i18n="index.statEdges">述及关系</dt><dd>107</dd></div>
-            <div><dt data-i18n="index.statClusters">交游梅簇</dt><dd>7</dd></div>
-          </dl>
-        </div>
-        <figure class="hero__art reveal">
-          <span class="hero__art-disc" aria-hidden="true"></span>
-          <img src="assets/img/plum-hero.svg" alt="" width="900" height="900" fetchpriority="high">
-          <figcaption class="hero__caption">
-            <span class="hero__caption-line" aria-hidden="true"></span>
-            <span data-i18n="index.artCaption">一瓣一墨痕，一枝一因缘。</span>
-          </figcaption>
+          <div class="garden__veil" aria-hidden="true"></div>
+          <div class="garden__intro">
+            <div class="shell garden__intro-inner">
+              <div class="hero__copy">
+                <p class="eyebrow" data-i18n="index.heroEyebrow">卷一 · 序厅</p>
+                <h1 class="hero__title" id="heroTitle">
+                  <span class="hero__title-main" data-i18n="index.heroTitle">墨脉梅痕</span>
+                  <span class="hero__title-latin" data-i18n="index.heroLatin">INKLINE BLOSSOMS</span>
+                </h1>
+                <p class="hero__lead" data-i18n="index.heroLead">二十五位书家，一百零七条述及，七簇交游。循一枝墨梅，读古人如何被彼此反复提起。</p>
+                <div class="hero__actions">
+                  <a class="btn btn--primary" id="heroStart" href="#choose">
+                    <span data-i18n="index.start">开始观展</span><span class="btn__arrow" aria-hidden="true">→</span>
+                  </a>
+                  <a class="text-link" href="#aboutName" data-i18n="index.aboutName">何谓“墨脉梅痕”</a>
+                </div>
+                <dl class="hero__stats" aria-label="项目数据" data-i18n-aria-label="index.statsAria">
+                  <div><dt data-i18n="index.statCalligraphers">书家</dt><dd>25</dd></div>
+                  <div><dt data-i18n="index.statEdges">述及关系</dt><dd>107</dd></div>
+                  <div><dt data-i18n="index.statClusters">交游梅簇</dt><dd>7</dd></div>
+                </dl>
+              </div>
+            </div>
+          </div>
           <span class="hero__art-seal" aria-hidden="true" data-i18n="index.artSeal">墨脉</span>
-        </figure>
-        <a class="hero__scrollcue" href="#aboutName" aria-label="向下阅读" data-i18n-aria-label="index.scrollAria">
-          <span data-i18n="index.scrollCue">循墨而下</span><i aria-hidden="true"></i>
-        </a>
+
+          <div class="garden__pick" data-garden-pick hidden aria-labelledby="gardenPickTitle">
+            <p class="eyebrow" data-i18n="index.chooseEyebrow">择笔 · 同行</p>
+            <h2 id="gardenPickTitle" data-i18n="index.chooseTitle">带一支毛笔，走进梅谱</h2>
+            <p class="section-lead" data-i18n="index.chooseLead">四支笔，四种笔性。它们只是你的引路者，不代言任何一位书家。</p>
+            <div class="garden__brushrow" data-garden-brushes role="group" aria-labelledby="gardenPickTitle"></div>
+            <div class="garden__pickfoot">
+              <p class="garden__pickhint" data-garden-pickhint data-i18n="index.selectionHint" aria-live="polite">请先从四支毛笔中，选一位同行者。</p>
+              <button class="garden__replay text-link" type="button" data-garden-replay><span aria-hidden="true">↺</span><span data-i18n="network.replayIntro">重温梅开</span></button>
+            </div>
+          </div>
+
+          <div class="garden__dossier" data-garden-dossier hidden role="dialog" aria-modal="true" aria-labelledby="gardenDossierName">
+            <button class="garden__dossierclose" type="button" data-garden-close aria-label="关闭" data-i18n-aria-label="common.close"><span aria-hidden="true">×</span></button>
+            <div class="garden__dossierart"><img data-garden-dossier-img src="" alt=""></div>
+            <div class="garden__dossiermain">
+              <p class="garden__dossierlatin" data-garden-dossier-en></p>
+              <h2 id="gardenDossierName"><span data-garden-dossier-name></span><small data-garden-dossier-title></small></h2>
+              <blockquote class="garden__dossierquote" data-garden-dossier-quote></blockquote>
+              <p class="garden__dossierdesc" data-garden-dossier-desc></p>
+            </div>
+            <dl class="garden__dossiermeta">
+              <div><dt data-i18n="index.scriptLabel">适配书体</dt><dd data-garden-dossier-scripts></dd></div>
+              <div><dt data-i18n="index.flawLabel">小缺点</dt><dd data-garden-dossier-flaw></dd></div>
+              <div><dt data-i18n="index.dailyLabel">日常</dt><dd data-garden-dossier-daily></dd></div>
+            </dl>
+            <button class="btn btn--primary garden__dossiergo" type="button" data-garden-confirm><span data-i18n="index.enter">开始观展</span><span class="btn__arrow" aria-hidden="true">→</span></button>
+          </div>
+
+          <p class="garden__live sr-only" data-garden-live aria-live="polite"></p>
+        </div>
       </div>
     </section>
 
@@ -104,6 +136,7 @@
   <script defer src="assets/js/data-bundle.js"></script>
   <script defer src="assets/js/i18n.js"></script>
   <script defer src="assets/js/common.js"></script>
+  <script defer src="assets/js/garden.js"></script>
   <script defer src="assets/js/index.js"></script>
 </body>
 </html>

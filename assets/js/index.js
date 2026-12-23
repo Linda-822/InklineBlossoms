@@ -102,6 +102,10 @@
     window.location.href = "network.html";
   }
   function goOrAsk(event) {
+    if (window.InkGarden && window.InkGarden.open()) {
+      event.preventDefault();
+      return;
+    }
     if (selected) {
       leaveForNetwork();
       return;

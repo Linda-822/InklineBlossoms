@@ -74,6 +74,7 @@
 
   var nodes = {};
   var toastTimer = null;
+  var narratorSpeakTimer = 0;
   var revealObserver = null;
 
   /* ---------- 文本与转义 ---------- */
@@ -300,12 +301,13 @@
       '  <div class="narrator__avatar" id="narratorAvatarWrap" title="拖动头像，把旁白放到任意角落" data-i18n-title="narrator.dragTitle"><img id="narratorAvatar" alt=""><span class="narrator__grip" aria-hidden="true">⋮⋮</span></div>',
       '  <div class="narrator__bubble">',
       '    <button class="narrator__close" id="narratorClose" type="button" aria-label="收起旁白" data-i18n-aria-label="narrator.close"><span aria-hidden="true">×</span></button>',
+      '    <p class="narrator__overline"><span class="narrator__pulse" aria-hidden="true"></span><span data-i18n="narrator.aria">毛笔讲解员旁白</span></p>',
       '    <p class="narrator__meta" id="narratorMeta"></p>',
       '    <p class="narrator__text" id="narratorText" aria-live="polite"></p>',
       '    <p class="narrator__drag" data-i18n="narrator.dragHint">可拖动 · 双击回原位</p>',
       '  </div>',
       '</aside>',
-      '<button class="narrator-reopen" id="narratorReopen" type="button" aria-label="展开旁白" data-i18n-aria-label="narrator.reopen" hidden><img id="narratorReopenImg" alt=""><span class="sr-only" data-i18n="narrator.reopen"></span></button>'
+      '<button class="narrator-reopen" id="narratorReopen" type="button" aria-label="展开旁白" data-i18n-aria-label="narrator.reopen" hidden><img id="narratorReopenImg" alt=""><span class="narrator-reopen__label" data-i18n="narrator.reopen"></span></button>'
     ].join("");
     while (holder.firstChild) document.body.appendChild(holder.firstChild);
 
@@ -460,6 +462,16 @@
     if (!speech) return "";
     return (lang === "zh" ? speech.zh : speech.en) || speech.zh || speech.en || "";
   }
+  function pulseNarrator() {
+    if (!nodes.narrator) return;
+    nodes.narrator.classList.remove("is-speaking");
+    void nodes.narrator.offsetWidth;
+    nodes.narrator.classList.add("is-speaking");
+    window.clearTimeout(narratorSpeakTimer);
+    narratorSpeakTimer = window.setTimeout(function () {
+      if (nodes.narrator) nodes.narrator.classList.remove("is-speaking");
+    }, 1450);
+  }
   function refreshNarration() {
     if (!nodes.narrator) return;
     var brush = currentBrush();
@@ -478,12 +490,15 @@
       return;
     }
     var text = speechInLang(speech);
+    var speechChanged = nodes.narratorText.textContent !== text;
+    var wasHidden = nodes.narrator.hidden;
     nodes.narratorText.textContent = text;
     nodes.narratorMeta.textContent = pick(brush.nameZh, brush.nameEn) + " · " + pick(brush.titleZh, brush.titleEn);
     nodes.narratorAvatar.src = brush.image;
     nodes.narratorReopenImg.src = brush.image;
     nodes.narrator.hidden = collapsed;
     nodes.narratorReopen.hidden = !collapsed;
+    if ((speechChanged || wasHidden) && !collapsed) pulseNarrator();
     if (narratorPos) window.requestAnimationFrame(function () { placeNarrator(narratorPos.x, narratorPos.y); });
   }
   function setNarrationProvider(fn) {

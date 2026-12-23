@@ -123,6 +123,13 @@
           var angle = number === 1 ? 0 : spec.start + j * 360 / number;
           var rad = angle * Math.PI / 180;
           var r = number === 1 ? 0 : (spec.radius || 56);
+          if (number !== 1) {
+            // The petal path ends at y=50 and is scaled by the node's
+            // degree-centrality scale. Pull smaller petals inward just enough
+            // that every base meets / overlaps the centre disc (r=11).
+            var ps = 0.74 + Math.sqrt(Math.max(0, Math.min(1, d.degreeCentrality || 0))) * (1.24 - 0.74);
+            r = Math.min(r, 50 * ps + 4);
+          }
           d._x = spec.cx + r * Math.cos(rad);
           d._y = spec.cy + r * Math.sin(rad);
           d._rot = number === 1 ? 0 : angle + 90;
