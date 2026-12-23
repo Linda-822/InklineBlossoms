@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="墨脉梅痕 · Inkline Blossoms：以梅花为形，阅读二十五位中国书家的述及关系，体验毛笔讲解、墨宝展区与羊年集字壁纸。" data-desc-zh="墨脉梅痕 · Inkline Blossoms：以梅花为形，阅读二十五位中国书家的述及关系，体验毛笔讲解、墨宝展区与羊年集字壁纸。" data-desc-en="Inkline Blossoms: a plum-blossom map of 25 Chinese calligraphers, with bilingual profiles, a handscroll treasury, brush-guide narration and a Year-of-the-Goat character-collage studio.">
+  <title>墨脉梅痕 · Inkline Blossoms｜序厅</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/boot.js"></script>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body data-page="index" data-title-zh="墨脉梅痕 · Inkline Blossoms｜序厅" data-title-en="Inkline Blossoms｜Prologue">
+  <a class="skip-link" href="#main" data-i18n="common.skip">跳至正文</a>
+  <div id="siteHeader"></div>
+
+  <main id="main">
+    <!-- 序厅主视觉：宣纸、淡墨梅枝与项目名 -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero__inner shell">
+        <div class="hero__copy">
+          <p class="eyebrow reveal" data-i18n="index.heroEyebrow">卷一 · 序厅</p>
+          <h1 class="hero__title reveal" id="heroTitle">
+            <span class="hero__title-main" data-i18n="index.heroTitle">墨脉梅痕</span>
+            <span class="hero__title-latin" data-i18n="index.heroLatin">INKLINE BLOSSOMS</span>
+          </h1>
+          <p class="hero__lead reveal" data-i18n="index.heroLead">二十五位书家，一百零七条述及，七簇交游。循一枝墨梅，读古人如何被彼此反复提起。</p>
+          <div class="hero__actions reveal">
+            <a class="btn btn--primary" id="heroStart" href="#choose">
+              <span data-i18n="index.start">开始观展</span><span class="btn__arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="text-link" href="#aboutName" data-i18n="index.aboutName">何谓“墨脉梅痕”</a>
+          </div>
+          <dl class="hero__stats reveal" aria-label="项目数据" data-i18n-aria-label="index.statsAria">
+            <div><dt data-i18n="index.statCalligraphers">书家</dt><dd>25</dd></div>
+            <div><dt data-i18n="index.statEdges">述及关系</dt><dd>107</dd></div>
+            <div><dt data-i18n="index.statClusters">交游梅簇</dt><dd>7</dd></div>
+          </dl>
+        </div>
+        <figure class="hero__art reveal">
+          <span class="hero__art-disc" aria-hidden="true"></span>
+          <img src="assets/img/plum-hero.svg" alt="" width="900" height="900" fetchpriority="high">
+          <figcaption class="hero__caption">
+            <span class="hero__caption-line" aria-hidden="true"></span>
+            <span data-i18n="index.artCaption">一瓣一墨痕，一枝一因缘。</span>
+          </figcaption>
+          <span class="hero__art-seal" aria-hidden="true" data-i18n="index.artSeal">墨脉</span>
+        </figure>
+        <a class="hero__scrollcue" href="#aboutName" aria-label="向下阅读" data-i18n-aria-label="index.scrollAria">
+          <span data-i18n="index.scrollCue">循墨而下</span><i aria-hidden="true"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- 名字的来处：先解释策展概念，再进入毛笔选择 -->
+    <section class="name-meaning" id="aboutName" aria-labelledby="nameMeaningTitle">
+      <div class="shell name-meaning__inner">
+        <div class="name-meaning__head reveal">
+          <p class="eyebrow" data-i18n="index.nameEyebrow">名字的来处</p>
+          <h2 id="nameMeaningTitle">
+            <span data-i18n="index.nameTerm1">墨脉</span>
+            <i aria-hidden="true"></i>
+            <span data-i18n="index.nameTerm2">梅痕</span>
+          </h2>
+          <p class="name-meaning__latin" data-i18n="index.nameLatin">INKLINE · BLOSSOMS</p>
+        </div>
+        <div class="name-meaning__copy reveal">
+          <p data-i18n="index.nameP1">墨脉，是笔法、人物与述及关系在时间里的流衍。</p>
+          <p data-i18n="index.nameP2">梅痕，是以五瓣梅花为图谱结构，让每条关系都成为纸上一枝可追踪的墨迹。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 四支拟人毛笔：选择后即成为全站光标与讲解员 -->
+    <section class="brush-select" id="choose" aria-labelledby="chooseTitle">
+      <div class="shell">
+        <div class="section-heading section-heading--split reveal">
+          <div>
+            <p class="eyebrow" data-i18n="index.chooseEyebrow">择笔 · 同行</p>
+            <h2 id="chooseTitle" data-i18n="index.chooseTitle">带一支毛笔，走进梅谱</h2>
+          </div>
+          <p class="section-lead" data-i18n="index.chooseLead">四支笔，四种笔性。它们只是你的引路者，不代言任何一位书家。</p>
+        </div>
+
+        <div class="brush-grid" id="brushGrid" role="radiogroup" aria-labelledby="chooseTitle"></div>
+        <noscript><p class="loading-line">请启用 JavaScript 以选择毛笔并进入展厅。</p></noscript>
+
+        <div class="brush-note reveal">
+          <span class="brush-note__mark" aria-hidden="true" data-i18n="index.brushNoteMark">注</span>
+          <p data-i18n="index.brushNote">毛笔只代表书体笔性，不关联特定书法家。</p>
+        </div>
+
+        <div class="start-row">
+          <p class="start-row__hint" id="selectionHint" aria-live="polite" data-i18n="index.selectionHint">请先从四支毛笔中，选一位同行者。</p>
+          <button class="btn btn--primary btn--begin" id="enterNetwork" type="button" disabled>
+            <span data-i18n="index.enter">开始观展</span><span class="btn__arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="siteFooter" class="site-footer"></footer>
+
+  <script defer src="assets/js/data-bundle.js"></script>
+  <script defer src="assets/js/i18n.js"></script>
+  <script defer src="assets/js/common.js"></script>
+  <script defer src="assets/js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "projectZh": "墨脉梅痕",
+    "projectEn": "Inkline Blossoms",
+    "styleCount": 4,
+    "artistCount": 10,
+    "characterFileCount": 127,
+    "distinctCharacterCount": 17,
+    "noteZh": "集字素材库是课程资料中的子集，不等同全部 25 位书家。没有单字素材的书家不会出现在选项中。",
+    "noteEn": "The collage library is a subset of the course dataset, not all 25 calligraphers. Calligraphers without character assets are never listed as options.",
+    "year": 2027,
+    "yearZh": "丁未羊年",
+    "yearEn": "Year of the Goat",
+    "watermarkZh": "本作品为风格集字模拟，非古代书家原迹复刻",
+    "watermarkEn": "This is stylistic calligraphy collage, NOT original historical artifact",
+    "watermark": "本作品为风格集字模拟，非古代书家原迹复刻 / This is stylistic calligraphy collage, NOT original historical artifact",
+    "canvas": {
+      "width": 1080,
+      "height": 2280,
+      "ratio": "9:19"
+    }
+  },
+  "styles": [
+    {
+      "id": "kaishu",
+      "nameZh": "楷书",
+      "nameEn": "Regular Script",
+      "artists": [
+        {
+          "id": "ouyangxun",
+          "nodeId": 4,
+          "nameZh": "欧阳询",
+          "nameEn": "Ouyang Xun",
+          "dynastyZh": "唐",
+          "dynastyEn": "Tang",
+          "portrait": "assets/portrait/ouyangxun.jpeg",
+          "characters": {
+            "三": "assets/calli/kaishu/ouyangxun/三.png",
+            "喜": "assets/calli/kaishu/ouyangxun/喜.png",
+            "年": "assets/calli/kaishu/ouyangxun/年.png",
+            "幸": "assets/calli/kaishu/ouyangxun/幸.png",
+            "开": "assets/calli/kaishu/ouyangxun/开.png",
+            "气": "assets/calli/kaishu/ouyangxun/气.png",
+            "泰": "assets/calli/kaishu/ouyangxun/泰.png",
+            "溢": "assets/calli/kaishu/ouyangxun/溢.png",
+            "瑞": "assets/calli/kaishu/ouyangxun/瑞.png",
+            "福": "assets/calli/kaishu/ouyangxun/福.png",
+            "纳": "assets/calli/kaishu/ouyangxun/纳.png",
+            "羊": "assets/calli/kaishu/ouyangxun/羊.png",
+            "遂": "assets/calli/kaishu/ouyangxun/遂.png",
+            "顺": "assets/calli/kaishu/ouyangxun/顺.png"
+          }
+        },
+        {
+          "id": "chusuiliang",
+          "nodeId": 5,
+          "nameZh": "褚遂良",
+          "nameEn": "Chu Suiliang",
+          "dynastyZh": "唐",
+          "dynastyEn": "Tang",
+          "portrait": "assets/portrait/chusuiliang.jpeg",
+          "characters": {
+            "三": "assets/calli/kaishu/chusuiliang/三.png",
+            "年": "assets/calli/kaishu/chusuiliang/年.png",
+            "幸": "assets/calli/kaishu/chusuiliang/幸.png",
+            "开": "assets/calli/kaishu/chusuiliang/开.png",
+            "泰": "assets/calli/kaishu/chusuiliang/泰.png",
+            "溢": "assets/calli/kaishu/chusuiliang/溢.png",
+            "福": "assets/calli/kaishu/chusuiliang/福.png",
+            "羊": "assets/calli/kaishu/chusuiliang/羊.png",
+            "遂": "assets/calli/kaishu/chusuiliang/遂.png",
+            "顺": "assets/calli/kaishu/chusuiliang/顺.png"
+          }
+        },
+        {
+          "id": "yanzhenqing",
+          "nodeId": 8,
+          "nameZh": "颜真卿",
+          "nameEn": "Yan Zhenqing",
+          "dynastyZh": "唐",
+          "dynastyEn": "Tang",
+          "portrait": "assets/portrait/yanzhenqing.jpeg",
+          "characters": {
+            "三": "assets/calli/kaishu/yanzhenqing/三.png",
+            "喜": "assets/calli/kaishu/yanzhenqing/喜.png",
+            "帆": "assets/calli/kaishu/yanzhenqing/帆.png",
+            "年": "assets/calli/kaishu/yanzhenqing/年.png",
+            "开": "assets/calli/kaishu/yanzhenqing/开.png",
+            "气": "assets/calli/kaishu/yanzhenqing/气.png",
+            "泰": "assets/calli/kaishu/yanzhenqing/泰.png",
+            "瑞": "assets/calli/kaishu/yanzhenqing/瑞.png",
+            "福": "assets/calli/kaishu/yanzhenqing/福.png",
+            "纳": "assets/calli/kaishu/yanzhenqing/纳.png",
+            "羊": "assets/calli/kaishu/yanzhenqing/羊.png",
+            "致": "assets/calli/kaishu/yanzhenqing/致.png",
+            "远": "assets/calli/kaishu/yanzhenqing/远.png",
+            "遂": "assets/calli/kaishu/yanzhenqing/遂.png",
+            "顺": "assets/calli/kaishu/yanzhenqing/顺.png"
+          }
+        },
+        {
+          "id": "zhaomengfu",
+          "nodeId": 16,
+          "nameZh": "赵孟頫",
+          "nameEn": "Zhao Mengfu",
+          "dynastyZh": "元",
+          "dynastyEn": "Yuan",
+          "portrait": "assets/portrait/zhaomengfu.jpeg",
+          "characters": {
+            "三": "assets/calli/kaishu/zhaomengfu/三.png",
+            "喜": "assets/calli/kaishu/zhaomengfu/喜.png",
+            "年": "assets/calli/kaishu/zhaomengfu/年.png",
+            "幸": "assets/calli/kaishu/zhaomengfu/幸.png",
+            "开": "assets/calli/kaishu/zhaomengfu/开.png",
+            "气": "assets/calli/kaishu/zhaomengfu/气.png",
+            "泰": "assets/calli/kaishu/zhaomengfu/泰.png",
+            "溢": "assets/calli/kaishu/zhaomengfu/溢.png",
+            "瑞": "assets/calli/kaishu/zhaomengfu/瑞.png",
+            "福": "assets/calli/kaishu/zhaomengfu/福.png",
+            "纳": "assets/calli/kaishu/zhaomengfu/纳.png",
+            "遂": "assets/calli/kaishu/zhaomengfu/遂.png",
+            "顺": "assets/calli/kaishu/zhaomengfu/顺.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lishu",
+      "nameZh": "隶书",
+      "nameEn": "Clerical Script",
+      "artists": [
+        {
+          "id": "wenzhengming",
+          "nodeId": 19,
+          "nameZh": "文徵明",
+          "nameEn": "Wen Zhengming",
+          "dynastyZh": "明",
+          "dynastyEn": "Ming",
+          "portrait": "assets/portrait/wenzhengming.jpeg",
+          "characters": {
+            "三": "assets/calli/lishu/wenzhengming/三.png",
+            "喜": "assets/calli/lishu/wenzhengming/喜.png",
+            "年": "assets/calli/lishu/wenzhengming/年.png",
+            "开": "assets/calli/lishu/wenzhengming/开.png",
+            "气": "assets/calli/lishu/wenzhengming/气.png",
+            "泰": "assets/calli/lishu/wenzhengming/泰.png",
+            "羊": "assets/calli/lishu/wenzhengming/羊.png",
+            "遂": "assets/calli/lishu/wenzhengming/遂.png",
+            "顺": "assets/calli/lishu/wenzhengming/顺.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "xingshu",
+      "nameZh": "行书",
+      "nameEn": "Running Script",
+      "artists": [
+        {
+          "id": "wangxizhi",
+          "nodeId": 2,
+          "nameZh": "王羲之",
+          "nameEn": "Wang Xizhi",
+          "dynastyZh": "东晋",
+          "dynastyEn": "Eastern Jin",
+          "portrait": "assets/portrait/wangxizhi.jpeg",
+          "characters": {
+            "三": "assets/calli/xingshu/wangxizhi/三.png",
+            "喜": "assets/calli/xingshu/wangxizhi/喜.png",
+            "年": "assets/calli/xingshu/wangxizhi/年.png",
+            "幸": "assets/calli/xingshu/wangxizhi/幸.png",
+            "开": "assets/calli/xingshu/wangxizhi/开.png",
+            "气": "assets/calli/xingshu/wangxizhi/气.png",
+            "泰": "assets/calli/xingshu/wangxizhi/泰.png",
+            "溢": "assets/calli/xingshu/wangxizhi/溢.png",
+            "福": "assets/calli/xingshu/wangxizhi/福.png",
+            "羊": "assets/calli/xingshu/wangxizhi/羊.png",
+            "遂": "assets/calli/xingshu/wangxizhi/遂.png",
+            "顺": "assets/calli/xingshu/wangxizhi/顺.png"
+          }
+        },
+        {
+          "id": "sushi",
+          "nodeId": 11,
+          "nameZh": "苏轼",
+          "nameEn": "Su Shi",
+          "dynastyZh": "宋",
+          "dynastyEn": "Song",
+          "portrait": "assets/portrait/sushi.jpeg",
+          "characters": {
+            "三": "assets/calli/xingshu/sushi/三.png",
+            "喜": "assets/calli/xingshu/sushi/喜.png",
+            "帆": "assets/calli/xingshu/sushi/帆.png",
+            "年": "assets/calli/xingshu/sushi/年.png",
+            "幸": "assets/calli/xingshu/sushi/幸.png",
+            "开": "assets/calli/xingshu/sushi/开.png",
+            "气": "assets/calli/xingshu/sushi/气.png",
+            "泰": "assets/calli/xingshu/sushi/泰.png",
+            "溢": "assets/calli/xingshu/sushi/溢.png",
+            "瑞": "assets/calli/xingshu/sushi/瑞.png",
+            "福": "assets/calli/xingshu/sushi/福.png",
+            "纳": "assets/calli/xingshu/sushi/纳.png",
+            "致": "assets/calli/xingshu/sushi/致.png",
+            "远": "assets/calli/xingshu/sushi/远.png",
+            "遂": "assets/calli/xingshu/sushi/遂.png",
+            "顺": "assets/calli/xingshu/sushi/顺.png"
+          }
+        },
+        {
+          "id": "mifu",
+          "nodeId": 13,
+          "nameZh": "米芾",
+          "nameEn": "Mi Fu",
+          "dynastyZh": "宋",
+          "dynastyEn": "Song",
+          "portrait": "assets/portrait/mifu.jpeg",
+          "characters": {
+            "三": "assets/calli/xingshu/mifu/三.png",
+            "喜": "assets/calli/xingshu/mifu/喜.png",
+            "帆": "assets/calli/xingshu/mifu/帆.png",
+            "年": "assets/calli/xingshu/mifu/年.png",
+            "幸": "assets/calli/xingshu/mifu/幸.png",
+            "开": "assets/calli/xingshu/mifu/开.png",
+            "气": "assets/calli/xingshu/mifu/气.png",
+            "泰": "assets/calli/xingshu/mifu/泰.png",
+            "溢": "assets/calli/xingshu/mifu/溢.png",
+            "瑞": "assets/calli/xingshu/mifu/瑞.png",
+            "福": "assets/calli/xingshu/mifu/福.png",
+            "纳": "assets/calli/xingshu/mifu/纳.png",
+            "致": "assets/calli/xingshu/mifu/致.png",
+            "远": "assets/calli/xingshu/mifu/远.png",
+            "遂": "assets/calli/xingshu/mifu/遂.png",
+            "顺": "assets/calli/xingshu/mifu/顺.png"
+          }
+        },
+        {
+          "id": "dongqichang",
+          "nodeId": 21,
+          "nameZh": "董其昌",
+          "nameEn": "Dong Qichang",
+          "dynastyZh": "明",
+          "dynastyEn": "Ming",
+          "portrait": "assets/portrait/dongqichang.jpeg",
+          "characters": {
+            "三": "assets/calli/xingshu/dongqichang/三.png",
+            "帆": "assets/calli/xingshu/dongqichang/帆.png",
+            "年": "assets/calli/xingshu/dongqichang/年.png",
+            "幸": "assets/calli/xingshu/dongqichang/幸.png",
+            "开": "assets/calli/xingshu/dongqichang/开.png",
+            "泰": "assets/calli/xingshu/dongqichang/泰.png",
+            "溢": "assets/calli/xingshu/dongqichang/溢.png",
+            "瑞": "assets/calli/xingshu/dongqichang/瑞.png",
+            "福": "assets/calli/xingshu/dongqichang/福.png",
+            "纳": "assets/calli/xingshu/dongqichang/纳.png",
+            "羊": "assets/calli/xingshu/dongqichang/羊.png",
+            "致": "assets/calli/xingshu/dongqichang/致.png",
+            "远": "assets/calli/xingshu/dongqichang/远.png",
+            "遂": "assets/calli/xingshu/dongqichang/遂.png",
+            "顺": "assets/calli/xingshu/dongqichang/顺.png"
+          }
+        }
+      ]
+    },
+    {
+      "id": "zhuanshu",
+      "nameZh": "篆书",
+      "nameEn": "Seal Script",
+      "artists": [
+        {
+          "id": "dengshiru",
+          "nodeId": 23,
+          "nameZh": "邓石如",
+          "nameEn": "Deng Shiru",
+          "dynastyZh": "清",
+          "dynastyEn": "Qing",
+          "portrait": "assets/portrait/dengshiru.jpeg",
+          "characters": {
+            "三": "assets/calli/zhuanshu/dengshiru/三.png",
+            "年": "assets/calli/zhuanshu/dengshiru/年.png",
+            "开": "assets/calli/zhuanshu/dengshiru/开.png",
+            "泰": "assets/calli/zhuanshu/dengshiru/泰.png",
+            "羊": "assets/calli/zhuanshu/dengshiru/羊.png",
+            "遂": "assets/calli/zhuanshu/dengshiru/遂.png",
+            "顺": "assets/calli/zhuanshu/dengshiru/顺.png"
+          }
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    {
+      "id": "sanyang-kaitai",
+      "text": "三羊开泰",
+      "original": "三阳开泰",
+      "pinyin": "sān yáng kāi tài",
+      "glossEn": "Three Yang Lines Bring Spring",
+      "meaningZh": "出自《周易》泰卦，三阳爻象征阳气盛长、冬去春来；借“阳”与“羊”谐音，喻吉亨通泰、万象更新，是新春祝福语。",
+      "meaningEn": "From the Tai hexagram of the I Ching: three yang lines mark the triumph of light over dark and the return of spring. A New Year blessing for prosperity and renewal.",
+      "replacedZh": "阳 → 羊",
+      "replacedEn": "All yáng syllables are written with the character 羊.",
+      "chars": [
+        "三",
+        "羊",
+        "开",
+        "泰"
+      ]
+    },
+    {
+      "id": "xiqi-yangyang",
+      "text": "喜气羊羊",
+      "original": "喜气洋洋",
+      "pinyin": "xǐ qì yáng yáng",
+      "glossEn": "Joy Fills the Air",
+      "meaningZh": "充满欢喜、喜庆的气氛，形容非常高兴、热闹欢腾；取“洋”与“羊”谐音。",
+      "meaningEn": "Brimming with joyful, festive cheer; a lively and happy atmosphere.",
+      "replacedZh": "洋 → 羊",
+      "replacedEn": "All yáng syllables are written with the character 羊.",
+      "chars": [
+        "喜",
+        "气",
+        "羊",
+        "羊"
+      ]
+    },
+    {
+      "id": "ruiyang-nafu",
+      "text": "瑞羊纳福",
+      "original": "瑞阳纳福",
+      "pinyin": "ruì yáng nà fú",
+      "glossEn": "Auspicious Sun Brings Blessings",
+      "meaningZh": "吉祥的阳光（阳气）带来福气，寓新年迎祥纳吉、福气临门。",
+      "meaningEn": "Auspicious sunlight brings blessings—welcoming good fortune in the new year.",
+      "replacedZh": "阳 → 羊",
+      "replacedEn": "All yáng syllables are written with the character 羊.",
+      "chars": [
+        "瑞",
+        "羊",
+        "纳",
+        "福"
+      ]
+    },
+    {
+      "id": "yangfan-zhiyuan",
+      "text": "羊帆致远",
+      "original": "扬帆致远",
+      "pinyin": "yáng fān zhì yuǎn",
+      "glossEn": "Set Sail for Distant Shores",
+      "meaningZh": "扬帆起航、驶向远方，喻志向高远、前程广阔；取“扬”与“羊”谐音。",
+      "meaningEn": "Hoisting the sail for distant shores—aiming high and reaching far.",
+      "replacedZh": "扬 → 羊",
+      "replacedEn": "All yáng syllables are written with the character 羊.",
+      "chars": [
+        "羊",
+        "帆",
+        "致",
+        "远"
+      ]
+    },
+    {
+      "id": "yangyang-shunsui",
+      "text": "羊年顺遂",
+      "original": "羊年顺遂",
+      "pinyin": "yáng yáng shùn suì",
+      "glossEn": "All Goes Well, Abundantly",
+      "meaningZh": "寓意羊年诸事顺利、如意通达。",
+      "meaningEn": "May everything go well as one wishes in the coming new year.",
+      "replacedZh": "",
+      "replacedEn": "All yáng syllables are written with the character 羊.",
+      "chars": [
+        "羊",
+        "年",
+        "顺",
+        "遂"
+      ]
+    },
+    {
+      "id": "xingfu-yangyi",
+      "text": "幸福羊溢",
+      "original": "幸福洋溢",
+      "pinyin": "xìng fú yáng yì",
+      "glossEn": "Happiness Overflowing",
+      "meaningZh": "幸福充盈满溢、自然流露，形容内心满怀喜悦与满足。",
+      "meaningEn": "Happiness overflowing—joy and contentment that fill the heart.",
+      "replacedZh": "洋 → 羊",
+      "replacedEn": "All yáng syllables are written with the character 羊.",
+      "chars": [
+        "幸",
+        "福",
+        "羊",
+        "溢"
+      ]
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "bg1",
+      "file": "assets/img/paper-1.jpg",
+      "nameZh": "岁纸 · 双羊迎春",
+      "nameEn": "Ground I · Sheep at the Gate",
+      "textTop": 590,
+      "cell": 255,
+      "centerX": 540,
+      "ink": "#2A1C16"
+    },
+    {
+      "id": "bg2",
+      "file": "assets/img/paper-2.jpg",
+      "nameZh": "岁纸 · 月下吉羊",
+      "nameEn": "Ground II · Sheep under the Moon",
+      "textTop": 280,
+      "cell": 255,
+      "centerX": 540,
+      "ink": "#FFF0D2"
+    },
+    {
+      "id": "bg3",
+      "file": "assets/img/paper-3.jpg",
+      "nameZh": "岁纸 · 如意拱春",
+      "nameEn": "Ground III · An Arch of Blessings",
+      "textTop": 480,
+      "cell": 255,
+      "centerX": 540,
+      "ink": "#321E16"
+    },
+    {
+      "id": "bg4",
+      "file": "assets/img/paper-4.jpg",
+      "nameZh": "岁纸 · 灯火纳福",
+      "nameEn": "Ground IV · Lanterns and Blessings",
+      "textTop": 250,
+      "cell": 255,
+      "centerX": 540,
+      "ink": "#FFF0D2"
+    },
+    {
+      "id": "bg5",
+      "file": "assets/img/paper-5.jpg",
+      "nameZh": "岁纸 · 瑞羊送福",
+      "nameEn": "Ground V · The Auspicious Sheep Brings Fortune",
+      "textTop": 250,
+      "cell": 255,
+      "centerX": 540,
+      "ink": "#FFF0D2"
+    },
+    {
+      "id": "bg6",
+      "file": "assets/img/paper-6.jpg",
+      "nameZh": "岁纸 · 花灯照岁",
+      "nameEn": "Ground VI · Lanterns Light the Year",
+      "textTop": 340,
+      "cell": 255,
+      "centerX": 540,
+      "ink": "#302019"
+    }
+  ],
+  "characterReadings": {
+    "三": {
+      "pinyin": "sān",
+      "glossZh": "三",
+      "glossEn": "three"
+    },
+    "喜": {
+      "pinyin": "xǐ",
+      "glossZh": "喜悦",
+      "glossEn": "joy"
+    },
+    "帆": {
+      "pinyin": "fān",
+      "glossZh": "船帆",
+      "glossEn": "sail"
+    },
+    "年": {
+      "pinyin": "nián",
+      "glossZh": "年岁",
+      "glossEn": "year"
+    },
+    "幸": {
+      "pinyin": "xìng",
+      "glossZh": "幸运",
+      "glossEn": "good fortune"
+    },
+    "开": {
+      "pinyin": "kāi",
+      "glossZh": "开启",
+      "glossEn": "open; begin"
+    },
+    "气": {
+      "pinyin": "qì",
+      "glossZh": "气韵",
+      "glossEn": "breath; spirit"
+    },
+    "泰": {
+      "pinyin": "tài",
+      "glossZh": "安泰",
+      "glossEn": "peace; grandeur"
+    },
+    "溢": {
+      "pinyin": "yì",
+      "glossZh": "充盈",
+      "glossEn": "overflow"
+    },
+    "瑞": {
+      "pinyin": "ruì",
+      "glossZh": "祥瑞",
+      "glossEn": "auspicious"
+    },
+    "福": {
+      "pinyin": "fú",
+      "glossZh": "福气",
+      "glossEn": "blessing"
+    },
+    "纳": {
+      "pinyin": "nà",
+      "glossZh": "接纳",
+      "glossEn": "to receive"
+    },
+    "羊": {
+      "pinyin": "yáng",
+      "glossZh": "羊",
+      "glossEn": "sheep / goat"
+    },
+    "致": {
+      "pinyin": "zhì",
+      "glossZh": "到达；实现",
+      "glossEn": "to reach; attain"
+    },
+    "远": {
+      "pinyin": "yuǎn",
+      "glossZh": "远大",
+      "glossEn": "far"
+    },
+    "遂": {
+      "pinyin": "suì",
+      "glossZh": "如愿",
+      "glossEn": "to fulfil; smoothly"
+    },
+    "顺": {
+      "pinyin": "shùn",
+      "glossZh": "顺利",
+      "glossEn": "smooth; favourable"
+    }
+  }
+}

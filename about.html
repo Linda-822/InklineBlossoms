@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="数据说明：墨脉梅痕的策展结语、书法家筛选标准、述及关系边规则、度与模块化指标、集字素材说明与版权声明。" data-desc-zh="数据说明：墨脉梅痕的策展结语、书法家筛选标准、述及关系边规则、度与模块化指标、集字素材说明与版权声明。" data-desc-en="Colophon: curatorial note, dataset method, citation weights, modularity, character-collage coverage and image rights for Inkline Blossoms.">
+  <title>数据说明 · Colophon｜墨脉梅痕</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/boot.js"></script>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body data-page="about" data-title-zh="数据说明 · Colophon｜墨脉梅痕" data-title-en="Colophon｜Inkline Blossoms">
+  <a class="skip-link" href="#main" data-i18n="common.skip">跳至正文</a>
+  <div id="siteHeader"></div>
+
+  <main id="main" class="page page--about">
+    <header class="page-masthead masthead--about">
+      <div class="shell">
+        <p class="eyebrow reveal" data-i18n="about.eyebrow">卷末 · 数据说明</p>
+        <div class="masthead-row">
+          <h1 class="reveal">
+            <span data-i18n="about.title">数据说明</span>
+            <small data-i18n="about.latin">COLOPHON</small>
+          </h1>
+          <p class="masthead-lead reveal" data-i18n="about.lead">一枝梅的背面，是一张可核验的数据地图。这里写下我们如何取人、连线、计算，也写下哪些事情没有做。</p>
+        </div>
+        <div class="masthead-actions reveal">
+          <a class="masthead-next" href="index.html"><span data-i18n="journey.aboutCta">回到序厅</span><i aria-hidden="true">→</i></a>
+        </div>
+      </div>
+    </header>
+
+    <div class="shell about-layout">
+      <aside class="about-toc reveal" data-i18n-aria-label="about.tocAria" aria-label="本页目录">
+        <p class="side-label" data-i18n="about.tocLabel">本页目录</p>
+        <nav>
+          <a href="#curation" data-i18n="about.tocCuration">策展结语</a>
+          <a href="#dataset" data-i18n="about.tocDataset">数据集与网络</a>
+          <a href="#memoryNote" data-i18n="about.tocMemory">集字说明</a>
+          <a href="#rights" data-i18n="about.tocRights">素材与版权</a>
+          <a href="#thanks" data-i18n="about.tocThanks">致谢</a>
+        </nav>
+        <span class="about-toc__seal" aria-hidden="true" data-i18n="about.tocSeal">墨脉</span>
+        <a class="about-toc__home" href="index.html"><span aria-hidden="true">←</span><span data-i18n="about.backHomeShort">回到序厅</span></a>
+      </aside>
+
+      <div class="about-content">
+        <!-- 01 策展结语 -->
+        <section class="about-block reveal" id="curation">
+          <p class="eyebrow" data-i18n="about.curationEyebrow">01 · 策展结语</p>
+          <h2 data-i18n="about.curationTitle">让一枝梅，替我们记住关系。</h2>
+          <p class="about-lede" data-i18n="about.curationP1">二十五位书家，生于不同朝代，隔着数百年，在彼此的笔迹与题跋中被反复提起。我们把这一百零七条述及关系，放进七丛梅花里：每片花瓣是一位书家，每条墨线是一次被看见、被谈论、被接续的时刻。</p>
+          <p data-i18n="about.curationP2">这不是一张简单的“朋友圈”。度的疏密提醒我们谁被反复述及；模块度告诉我们，以时代为界的群体，并不天然就是紧密的社区。梅谱上还有一些孤零零的花瓣——不是他们不重要，而是这份数据暂时没有替他们记下回声。</p>
+          <blockquote class="curation-quote" data-i18n="about.curationQuote">看见关系，也看见关系之外的留白。</blockquote>
+          <p data-i18n="about.curationP3">愿你在每一片花瓣前停一停。先读人，再读字；先看线，再看线外的空白。</p>
+        </section>
+
+        <!-- 02 数据集与网络 -->
+        <section class="about-block reveal" id="dataset">
+          <p class="eyebrow" data-i18n="about.datasetEyebrow">02 · 数据集与网络</p>
+          <h2 data-i18n="about.datasetTitle">一张图，如何长出来。</h2>
+          <div class="about-stat-row">
+            <div><strong id="aboutNodeCount">25</strong><span data-i18n="about.statPeople">位书家</span></div>
+            <div><strong id="aboutEdgeCount">107</strong><span data-i18n="about.statEdges">条无向边</span></div>
+            <div><strong id="aboutMentionCount">1544</strong><span data-i18n="about.statMentions">次双向述及</span></div>
+            <div><strong id="aboutGroupCount">7</strong><span data-i18n="about.statGroups">个策展梅簇</span></div>
+          </div>
+
+          <div class="data-files">
+            <span class="data-files__label" data-i18n="about.dataFiles">数据文件</span>
+            <a href="data/citation_nodes.json" target="_blank" rel="noopener">citation_nodes.json</a>
+            <a href="data/citation_edges.json" target="_blank" rel="noopener">citation_edges.json</a>
+            <a href="data/calli_char_lib.json" target="_blank" rel="noopener">calli_char_lib.json</a>
+            <a href="data/brush_config.json" target="_blank" rel="noopener">brush_config.json</a>
+            <a href="data/citation_nodes.csv" target="_blank" rel="noopener">citation_nodes.csv</a>
+            <a href="data/citation_edges.csv" target="_blank" rel="noopener">citation_edges.csv</a>
+            <a href="data/DATA_AUDIT.md" target="_blank" rel="noopener">DATA_AUDIT.md</a>
+          </div>
+          <p class="data-files__hint" data-i18n="about.gephiHint">Gephi 验证：节点表用 citation_nodes.csv 的 Id / Label，边表用 citation_edges.csv 的 Source / Target / Weight（Type=Undirected）。两表与 JSON 逐项一致。</p>
+
+          <h3 data-i18n="about.filterTitle">书法家筛选标准</h3>
+          <p data-i18n="about.filterP">本项目沿用课程数据集的收录范围：上起三国魏，下讫清，共二十五位书家；兼顾时代跨度、书史代表性与资料的可核查性。书家简介、生卒与作品目录均据原始表格，未在名单之外增添人物，也没有用生成模型补写史实。</p>
+
+          <h3 data-i18n="about.edgeTitle">述及关系边如何构建</h3>
+          <p data-i18n="about.edgeP1">以原始资料中两位书家彼此述及的记录为据：a → b 与 b → a 分别计数，相加为 total；同一对书家合并为一条无向边。图中的线宽只表达双向合计的强度，详情页则分别保留两个方向，看看是谁先提起谁。</p>
+          <p data-i18n="about.edgeP2">述及不等于直接交游，更不是价值高低的评比。它只说明：在整理者所见的文献材料里，这两个名字曾被放在同一个谈论的语境中。方向数值保留这一区别，避免把复杂关系压成一个“好友数”。</p>
+          <div class="weight-table-wrap">
+            <table class="weight-table" data-i18n-aria-label="about.weightTableAria" aria-label="述及权重分档表">
+              <thead><tr><th data-i18n="about.weightColBand">权重档</th><th data-i18n="about.weightColMentions">双向合计次数</th><th data-i18n="about.weightColEdges">边数</th></tr></thead>
+              <tbody id="weightBody"></tbody>
+            </table>
+          </div>
+
+          <h3 data-i18n="about.degreeTitle">度与度中心性</h3>
+          <p data-i18n="about.degreeP">度（degree）是与一位书家直接相连的邻居数；度中心性（degree centrality）把它除以 N − 1（本项目为 24）。在梅谱里，花瓣的面积随度中心性缩放：苏轼以 20 位居首，度中心性为 0.833；康里巎巎与邓石如的度为 0，因此以“0°”标记，并与网络断开。</p>
+          <p class="formula-display" dir="ltr">DC(v) = degree(v) / (N − 1)</p>
+
+          <h3 data-i18n="about.modularityTitle">模块度：一个反直觉的结果</h3>
+          <div class="modularity-card">
+            <div class="modularity-card__value"><span>Q</span><strong id="aboutModularity">−0.069</strong></div>
+            <div>
+              <p data-i18n="about.modularityP1">我们使用数据自带的七个“时代—交游群体”作为分区，按述及权重计算模块度 Q。结果是负值：在这份数据里，跨群述及的权重反而高于群内述及。</p>
+              <p data-i18n="about.modularityP2">这提醒我们：时代相近、趣味相亲，并不自动等于统计意义上的高内聚社区。我们保留这个反直觉的结果，也不把它藏起来——它比一个漂亮的“朋友圈”更接近真实的文献传递。</p>
+            </div>
+          </div>
+          <p class="formula-display" dir="ltr">Q = Σ<sub>c</sub> [ L<sub>c</sub> / m − (K<sub>c</sub> / 2m)² ]</p>
+        </section>
+
+        <!-- 03 集字说明 -->
+        <section class="about-block reveal" id="memoryNote">
+          <p class="eyebrow" data-i18n="about.memoryEyebrow">03 · 集字说明</p>
+          <h2 data-i18n="about.memoryTitle">集字，不是生成。</h2>
+          <p data-i18n="about.memoryP1">留墨纪念厅只做一件事：把已经收集好的单字 PNG，沿同一书家、同一书体的风格排成竖行，再铺上岁纸背景。它不调用任何生成模型，也不改动历史字迹来“造”一个字。</p>
+          <p data-i18n="about.memoryP2">因此，集字素材库只是课程数据集的子集：并非二十五位书家都有可用单字，也并非每位有素材的书家都能集出每一句吉语。下拉选项会先检查所选吉语的每一个字是否都有素材；只有齐备的书家才会被渲染。</p>
+          <div class="collection-stats">
+            <div><strong id="calliArtistCount">10</strong><span data-i18n="about.calliArtists">位书家有单字</span></div>
+            <div><strong id="calliStyleCount">4</strong><span data-i18n="about.calliStyles">种书体</span></div>
+            <div><strong id="calliFileCount">127</strong><span data-i18n="about.calliFiles">个单字 PNG</span></div>
+            <div><strong id="calliCharCount">17</strong><span data-i18n="about.calliChars">个不同汉字</span></div>
+          </div>
+          <h3 data-i18n="about.coverageTitle">素材库覆盖（按书体）</h3>
+          <div class="coverage-grid" id="calliCoverage"></div>
+          <p data-i18n="about.memoryP3">六句吉语都来自课程提供的羊年词库；原词中读作 yáng 的字（阳、洋、扬）按规则谐音写作“羊”。导出图片只保留竖排集字与岁纸；免责声明仅在留墨纪念厅页面展示，不写入图片。</p>
+        </section>
+
+        <!-- 04 素材与版权 -->
+        <section class="about-block reveal" id="rights">
+          <p class="eyebrow" data-i18n="about.rightsEyebrow">04 · 素材与版权</p>
+          <h2 data-i18n="about.rightsTitle">把原作留在原地。</h2>
+          <div class="rights-grid">
+            <article class="rights-card">
+              <span class="rights-card__num">01</span>
+              <h3 data-i18n="about.rightMuseumTitle">博物馆文物</h3>
+              <p data-i18n="about.rightMuseumP">不存储高清原图；只保留馆方公开页面上的低分辨率预览缩略图，并把原作、释文与研究信息交还给官方平台。点击作品外链，永远在新标签页打开。</p>
+            </article>
+            <article class="rights-card">
+              <span class="rights-card__num">02</span>
+              <h3 data-i18n="about.rightRubbingTitle">公版法书拓片</h3>
+              <p data-i18n="about.rightRubbingP">拓片图像取自公版开放资源或公开图库预览，项目仓库只保留经缩小的缩略图与集字裁切单字；原始大文件在本地归档，不随站点发布。</p>
+            </article>
+            <article class="rights-card">
+              <span class="rights-card__num">03</span>
+              <h3 data-i18n="about.rightPortraitTitle">画像、岁纸与集字</h3>
+              <p data-i18n="about.rightPortraitP">书家画像使用课程资料提供的公版画像，不以 AI 生成或补画人像；六张羊年岁纸、单字素材亦来自课程资料。英文介绍为原中文简介的忠实节译。</p>
+            </article>
+          </div>
+
+          <h3 data-i18n="about.sourcesTitle">素材来源清单</h3>
+          <ul class="source-list">
+            <li><strong data-i18n="about.sourceCourseTitle">课程资料</strong><span data-i18n="about.sourceCourseP">calligrapher_nodes.csv、calligrapher_edges.csv、calligrapher_intro.xlsx、calligrapher_masterpieces.xlsx、BP_character.xlsx、nyw_meaning.xlsx；portraits、characters 与 paper 目录。</span></li>
+            <li><strong data-i18n="about.sourceVideoTitle">引子动画</strong><span data-i18n="about.sourceVideoP">由课程提供的 animation.mp4 裁切而成；原片带有平台 AI 生成标识，已按课程修改要求裁去该标识，仅用作由远及近的意境引子，不作历史原作或复原图。</span></li>
+            <li><a href="https://www.dpm.org.cn/" target="_blank" rel="noopener"><span data-i18n="about.linkDpm">故宫博物院</span> <span aria-hidden="true">↗</span></a><span data-i18n="about.sourceDpmP">38 件作品的官方详情页面、官方来源链接与低清预览图。</span></li>
+            <li><a href="https://g2.ltfc.net/" target="_blank" rel="noopener"><span data-i18n="about.linkLtfc">中华珍宝馆</span> <span aria-hidden="true">↗</span></a><span data-i18n="about.sourceLtfcP">8 件作品的来源链接与官方页面信息。</span></li>
+            <li><a href="https://digitalarchive.npm.gov.tw/" target="_blank" rel="noopener"><span data-i18n="about.linkNpm">台北故宫数位典藏</span> <span aria-hidden="true">↗</span></a><span data-i18n="about.sourceNpmP">4 件作品的来源链接与馆藏信息。</span></li>
+            <li><a href="https://www.cca1981.org.cn/" target="_blank" rel="noopener"><span data-i18n="about.linkCca">中国书法家协会</span> <span aria-hidden="true">↗</span></a><span data-i18n="about.sourceCcaP">《严仁墓志铭》《澄心堂纸帖》的低清公开配图。</span></li>
+            <li><a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons <span aria-hidden="true">↗</span></a><span data-i18n="about.sourceWikiP">《秾芳诗帖》的公版图像 NongfangShitie.jpg。</span></li>
+            <li><a href="https://www.huitu.com/" target="_blank" rel="noopener"><span data-i18n="about.linkHuitu">汇图网</span> <span aria-hidden="true">↗</span></a><span data-i18n="about.sourceHuituP">《肚痛帖》《论书帖》《神策军碑》《夏日诗帖》的公版图库低清预览。</span></li>
+            <li><a href="https://www.shufawang.cn/" target="_blank" rel="noopener"><span data-i18n="about.linkShufawang">书法网</span> <span aria-hidden="true">↗</span></a><span data-i18n="about.sourceShufawangP">《临王献之飞鸟帖》的公开图库预览。</span></li>
+            <li><a href="https://www.xiaoxiong360.com/" target="_blank" rel="noopener"><span data-i18n="about.linkXx">小熊360书法图库</span> <span aria-hidden="true">↗</span></a><span data-i18n="about.sourceXxP">《宣示表》的公开图库预览。</span></li>
+            <li><a href="https://www.sfzd.cn/" target="_blank" rel="noopener"><span data-i18n="about.linkSfzd">书法字典</span> <span aria-hidden="true">↗</span></a><span data-i18n="about.sourceSfzdP">《荐季直表》的公开图库预览。</span></li>
+            <li><a href="https://yihua.art/" target="_blank" rel="noopener"><span data-i18n="about.linkYihua">以画雅集</span> <span aria-hidden="true">↗</span></a><span data-i18n="about.sourceYihuaP">《自叙帖》的公开图库预览。</span></li>
+            <li><a href="https://www.sohu.com/" target="_blank" rel="noopener"><span data-i18n="about.linkSohu">搜狐公开文章</span> <span aria-hidden="true">↗</span></a><span data-i18n="about.sourceSohuP">《雁塔圣教序记》的公开文章配图。</span></li>
+            <li><a href="https://d3js.org/" target="_blank" rel="noopener">D3.js v7.9.2 <span aria-hidden="true">↗</span></a><span data-i18n="about.sourceD3P">本地打包的关系网络可视化库（ISC 许可，见其仓库）。</span></li>
+          </ul>
+          <p class="source-more" data-i18n="about.sourceNote">另有 12 件作品的低清预览来自上列公开图库或公开文章；每件作品的详情页均标注具体图像来源。外部链接一律带有 target="_blank" 与 rel="noopener"。</p>
+          <details class="credit-details">
+            <summary data-i18n="about.creditDetails">逐件查看补充预览图来源</summary>
+            <div id="extraSources" class="extra-sources"></div>
+          </details>
+        </section>
+
+        <!-- 05 致谢 -->
+        <section class="about-block about-thanks reveal" id="thanks">
+          <p class="eyebrow" data-i18n="about.thanksEyebrow">05 · 致谢</p>
+          <h2 data-i18n="about.thanksTitle">谢谢每一位让墨迹继续被读到的人。</h2>
+          <p data-i18n="about.thanksP1">感谢课程指导教师与助教对数据集整理、方法框架与课程呈现的支持；感谢各馆与公开图库将古典书法开放给公众；感谢所有让这些墨迹被继续阅读、谈论与想象的人。</p>
+          <p data-i18n="about.thanksP2">本项目为课程设计作业，仅作非商业的学习与展示。若你对素材署名或版权有补充，欢迎在课程渠道中联系维护者。</p>
+          <div class="about-end-actions">
+            <a class="btn btn--primary" href="index.html"><span data-i18n="about.backHome">回到序厅，再看一枝梅</span><span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="network.html"><span data-i18n="about.viewAtlas">再看一次梅谱</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer id="siteFooter" class="site-footer"></footer>
+
+  <script defer src="assets/js/data-bundle.js"></script>
+  <script defer src="assets/js/i18n.js"></script>
+  <script defer src="assets/js/common.js"></script>
+  <script defer src="assets/js/about.js"></script>
+</body>
+</html>

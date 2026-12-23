@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="留墨纪念厅：用真实书家单字素材、六张羊年背景与 Canvas 实时合成 9:19 竖版壁纸，导出图片只含集字与岁纸。" data-desc-zh="留墨纪念厅：用真实书家单字素材、六张羊年背景与 Canvas 实时合成 9:19 竖版壁纸，导出图片只含集字与岁纸。" data-desc-en="Memory Hall: compose a 9:19 Year-of-the-Goat wallpaper from collected single-character assets on Canvas; the exported image contains only the characters and the ground.">
+  <title>留墨纪念厅 · Memory Hall｜墨脉梅痕</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/boot.js"></script>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body data-page="memory" data-title-zh="留墨纪念厅 · Memory Hall｜墨脉梅痕" data-title-en="Memory Hall｜Inkline Blossoms">
+  <a class="skip-link" href="#main" data-i18n="common.skip">跳至正文</a>
+  <div id="siteHeader"></div>
+
+  <main id="main" class="page page--memory">
+    <header class="page-masthead masthead--memory">
+      <div class="shell">
+        <p class="eyebrow reveal" data-i18n="memory.eyebrow">卷四 · 留墨纪念厅</p>
+        <div class="masthead-row">
+          <h1 class="reveal">
+            <span data-i18n="memory.title">留墨纪念厅</span>
+            <small data-i18n="memory.latin">THE MEMORY HALL</small>
+          </h1>
+          <p class="masthead-lead reveal" data-i18n="memory.lead">选一句羊年吉语，借一位书家的单字，铺一张岁纸。让墨落在你的屏幕上，再把这一方纪念带走。</p>
+        </div>
+        <div class="memory-badges reveal">
+          <span>9:19</span><span>1080 × 2280 px</span>
+        </div>
+        <div class="masthead-actions reveal">
+          <a class="masthead-next" href="#memoryHistory"><span data-i18n="memory.historyLink">查看留墨手记</span><i aria-hidden="true">↓</i></a>
+          <a class="masthead-next" href="about.html"><span data-i18n="journey.memoryCta">打开数据说明</span><i aria-hidden="true">→</i></a>
+        </div>
+      </div>
+    </header>
+
+    <section class="memory-studio" data-i18n-aria-label="memory.studioAria" aria-label="集字壁纸创作台">
+      <div class="shell studio-layout">
+        <div class="studio-controls">
+          <!-- 步骤一 -->
+          <section class="studio-step reveal" aria-labelledby="memoryStep1">
+            <div class="step-head">
+              <span class="step-index" data-i18n="memory.step1Num">壹</span>
+              <div>
+                <h2 id="memoryStep1" data-i18n="memory.step1Title">选一句羊年吉语</h2>
+                <p data-i18n="memory.step1Desc">六句吉语，皆取羊年谐音之趣。点选一句，听它是什么意思。</p>
+              </div>
+            </div>
+            <div class="keyword-grid" id="keywordGrid" role="radiogroup" aria-labelledby="memoryStep1"></div>
+            <div class="keyword-meaning" id="keywordMeaning">
+              <span class="keyword-meaning__label" data-i18n="memory.wordNoteLabel">词笺</span>
+              <p id="keywordMeaningText"></p>
+            </div>
+            <p class="step-note" data-i18n="memory.yangNote">原词中读作 yáng 的字，谐音写作“羊”。</p>
+          </section>
+
+          <!-- 步骤二 -->
+          <section class="studio-step reveal" aria-labelledby="memoryStep2">
+            <div class="step-head">
+              <span class="step-index" data-i18n="memory.step2Num">贰</span>
+              <div>
+                <h2 id="memoryStep2" data-i18n="memory.step2Title">择一书风与书家</h2>
+                <p data-i18n="memory.step2Desc">择一种书风，再选一位能写全此句的书家。</p>
+              </div>
+            </div>
+            <div class="style-tabs" id="styleTabs" role="group" data-i18n-aria-label="memory.styleGroupAria" aria-label="书风"></div>
+            <div class="artist-picker">
+              <label for="artistSelect" data-i18n="memory.artistLabel">集字书家</label>
+              <div class="select-wrap">
+                <select id="artistSelect"></select>
+              </div>
+              <p class="artist-meta" id="artistMeta"></p>
+              <p class="step-note" data-i18n="memory.artistFilterNote">只有能写全此句的书家，才会出现在这里。</p>
+            </div>
+          </section>
+
+          <!-- 步骤三 -->
+          <section class="studio-step reveal" aria-labelledby="memoryStep3">
+            <div class="step-head">
+              <span class="step-index" data-i18n="memory.step3Num">叁</span>
+              <div>
+                <h2 id="memoryStep3" data-i18n="memory.step3Title">铺一张岁纸</h2>
+                <p data-i18n="memory.step3Desc">三张 9:19 岁纸默认可选；在墨戏里攒够墨分，再逐张兑换另三张。</p>
+              </div>
+            </div>
+            <div class="wallet-bar" aria-live="polite">
+              <div class="wallet-bar__account">
+                <span class="wallet-bar__label" data-i18n="memory.walletLabel">我的墨分</span>
+                <strong data-wallet-points>0</strong>
+                <span class="wallet-bar__unlocked" data-wallet-unlocked></span>
+              </div>
+              <p class="wallet-bar__rule" data-i18n="memory.walletRule">答对一题 +2，完成一轮 +5，复原一帖 +10。</p>
+              <a class="text-link" href="gallery.html#games"><span data-i18n="memory.walletGo">去墨戏赚墨分</span><span aria-hidden="true">→</span></a>
+            </div>
+            <div class="background-grid" id="backgroundGrid" role="radiogroup" aria-labelledby="memoryStep3"></div>
+          </section>
+
+          <div class="studio-footnote reveal">
+            <p data-i18n="memory.resetHint">换一句、换一纸，随时可以重新开始。</p>
+          </div>
+        </div>
+
+        <!-- 步骤四与五：右侧固定预览 -->
+        <aside class="preview-panel reveal" aria-labelledby="previewTitle">
+          <div class="preview-head">
+            <div>
+              <p class="eyebrow" data-i18n="memory.step4Eyebrow">肆 · 实时预览</p>
+              <h2 id="previewTitle" data-i18n="memory.step4Title">你的羊年留墨</h2>
+            </div>
+            <span class="live-chip"><i aria-hidden="true"></i><span data-i18n="memory.liveChip">实时</span></span>
+          </div>
+
+          <div class="canvas-frame" id="canvasFrame">
+            <canvas id="wallpaperCanvas" width="1080" height="2280" data-i18n-aria-label="memory.canvasAria" aria-label="9:19 竖版羊年集字壁纸实时预览"></canvas>
+            <div class="canvas-loading" id="canvasLoading">
+              <span class="ink-loader" aria-hidden="true"></span>
+              <span data-i18n="memory.loading">研墨铺纸……</span>
+            </div>
+          </div>
+
+          <dl class="preview-meta">
+            <div><dt data-i18n="memory.metaPhrase">吉语</dt><dd id="previewPhrase"></dd></div>
+            <div><dt data-i18n="memory.metaHand">书风</dt><dd id="previewArtist"></dd></div>
+            <div><dt data-i18n="memory.metaSize">尺寸</dt><dd>9:19 · 1080 × 2280</dd></div>
+          </dl>
+
+          <div class="export-area">
+            <div class="export-head">
+              <span class="step-index" data-i18n="memory.step5Num">伍</span>
+              <h3 data-i18n="memory.step5Title">落墨成图</h3>
+            </div>
+            <button class="btn btn--primary btn--wide" id="exportPng" type="button" disabled>
+              <span data-i18n="memory.export">导出 PNG · 保存到本地</span><span aria-hidden="true">↓</span>
+            </button>
+            <button class="btn btn--ghost btn--wide" id="resetCreator" type="button">
+              <span aria-hidden="true">↺</span><span data-i18n="memory.reset">重置创作</span>
+            </button>
+            <p class="export-note" data-i18n="memory.exportNote">导出图片只保留书法关键字与岁纸；声明见本页。</p>
+            <p class="export-note export-ledger-link"><a class="text-link" href="#memoryHistory"><span data-i18n="memory.historyLink">查看留墨手记</span><span aria-hidden="true"> ↓</span></a></p>
+          </div>
+
+          <!-- 声明只在网页展示；导出图片仅有集字与岁纸 -->
+          <div class="disclaimer-card">
+            <span class="disclaimer-card__seal" aria-hidden="true" data-i18n="memory.disclaimerSeal">说明</span>
+            <div class="disclaimer-card__copy">
+              <p class="disclaimer-card__zh" lang="zh-CN">本作品为风格集字模拟，非古代书家原迹复刻。</p>
+              <p class="disclaimer-card__en" lang="en">This is stylistic calligraphy collage, NOT original historical artifact.</p>
+              <p class="disclaimer-card__extra" data-i18n="memory.exportDisclaimerNote">该免责声明仅在网页展示，不写入导出图片。</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 可查询的留墨历史：每次导出后在本机留一笔。 -->
+    <section class="memory-history" id="memoryHistory" aria-labelledby="memoryHistoryTitle">
+      <div class="shell">
+        <div class="memory-history__head reveal">
+          <div class="memory-history__intro">
+            <p class="eyebrow" data-i18n="memory.historyEyebrow">卷外一册 · 可检索</p>
+            <h2 id="memoryHistoryTitle" data-i18n="memory.historyTitle">留墨手记</h2>
+            <p data-i18n="memory.historyLead">每次导出的岁纸，都会在这里留下一笔。可按吉语、书家、书风或日期检索；点选旧墨，重新展到纸上。</p>
+          </div>
+          <div class="memory-history__tools">
+            <label class="sr-only" for="historySearch" data-i18n="memory.historySearchLabel">查询留墨记录</label>
+            <input id="historySearch" type="search" autocomplete="off" placeholder="搜吉语、书家、书风或日期…" data-i18n-placeholder="memory.historySearchPlaceholder">
+            <button class="btn btn--ghost btn--small" id="historyClear" type="button" data-i18n="memory.historyClear">清空手记</button>
+          </div>
+        </div>
+        <p class="memory-history__count" id="historyCount" aria-live="polite"></p>
+        <p class="memory-history__empty" id="historyEmpty" data-i18n="memory.historyEmpty">还没有留墨。选好一句吉语，导出第一张岁纸吧。</p>
+        <div class="history-grid" id="historyGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="journey-band" aria-labelledby="journeyMemoryTitle">
+      <div class="shell journey-band__inner">
+        <div class="journey-band__copy reveal">
+          <p class="eyebrow" data-i18n="journey.memoryEyebrow">最后一站 · 数据说明</p>
+          <h2 id="journeyMemoryTitle" data-i18n="journey.memoryTitle">读一读这张梅谱的背面</h2>
+          <p data-i18n="journey.memoryLead">数据、出处与做法，都在这页。集字是今人的风格游戏，不是古人的原迹。</p>
+        </div>
+        <a class="btn btn--primary btn--large journey-band__cta" href="about.html"><span data-i18n="journey.memoryCta">打开数据说明</span><span class="btn__arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="siteFooter" class="site-footer"></footer>
+
+  <script defer src="assets/js/data-bundle.js"></script>
+  <script defer src="assets/js/i18n.js"></script>
+  <script defer src="assets/js/common.js"></script>
+  <script defer src="assets/js/memory.js"></script>
+</body>
+</html>

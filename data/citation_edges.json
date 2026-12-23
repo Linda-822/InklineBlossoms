@@ -1,0 +1,1081 @@
+{
+  "meta": {
+    "descriptionZh": "同一对书家的双向述及合并为一条无向边；aToB / bToA 为两个方向的述及次数，total 为合计，weight 为 1–3 档权重。",
+    "descriptionEn": "Each pair is one undirected edge. aToB and bToA count mentions in each direction; total is their sum and weight is banded from 1 to 3.",
+    "weightRuleZh": "按数据集：1 档 1–9 次，2 档 10–37 次，3 档 50 次以上。原表没有 total 落在 38–49 的边。",
+    "weightRuleEn": "As in the dataset: weight 1 covers 1–9 mentions; weight 2 covers 10–37; weight 3 covers 50 and above. No source edge falls between 38 and 49.",
+    "bidirectionalEdges": 11
+  },
+  "edges": [
+    {
+      "source": 11,
+      "target": 12,
+      "sourceLabel": "苏轼",
+      "targetLabel": "黄庭坚",
+      "aToB": 122,
+      "bToA": 421,
+      "total": 543,
+      "weight": 3
+    },
+    {
+      "source": 24,
+      "target": 11,
+      "sourceLabel": "何绍基",
+      "targetLabel": "苏轼",
+      "aToB": 130,
+      "bToA": 0,
+      "total": 130,
+      "weight": 3
+    },
+    {
+      "source": 13,
+      "target": 11,
+      "sourceLabel": "米芾",
+      "targetLabel": "苏轼",
+      "aToB": 21,
+      "bToA": 48,
+      "total": 69,
+      "weight": 3
+    },
+    {
+      "source": 8,
+      "target": 12,
+      "sourceLabel": "颜真卿",
+      "targetLabel": "黄庭坚",
+      "aToB": 0,
+      "bToA": 55,
+      "total": 55,
+      "weight": 3
+    },
+    {
+      "source": 2,
+      "target": 11,
+      "sourceLabel": "王羲之",
+      "targetLabel": "苏轼",
+      "aToB": 0,
+      "bToA": 52,
+      "total": 52,
+      "weight": 3
+    },
+    {
+      "source": 11,
+      "target": 14,
+      "sourceLabel": "苏轼",
+      "targetLabel": "蔡襄",
+      "aToB": 50,
+      "bToA": 0,
+      "total": 50,
+      "weight": 3
+    },
+    {
+      "source": 2,
+      "target": 12,
+      "sourceLabel": "王羲之",
+      "targetLabel": "黄庭坚",
+      "aToB": 0,
+      "bToA": 37,
+      "total": 37,
+      "weight": 2
+    },
+    {
+      "source": 11,
+      "target": 8,
+      "sourceLabel": "苏轼",
+      "targetLabel": "颜真卿",
+      "aToB": 28,
+      "bToA": 0,
+      "total": 28,
+      "weight": 2
+    },
+    {
+      "source": 24,
+      "target": 12,
+      "sourceLabel": "何绍基",
+      "targetLabel": "黄庭坚",
+      "aToB": 28,
+      "bToA": 0,
+      "total": 28,
+      "weight": 2
+    },
+    {
+      "source": 6,
+      "target": 12,
+      "sourceLabel": "张旭",
+      "targetLabel": "黄庭坚",
+      "aToB": 1,
+      "bToA": 25,
+      "total": 26,
+      "weight": 2
+    },
+    {
+      "source": 13,
+      "target": 12,
+      "sourceLabel": "米芾",
+      "targetLabel": "黄庭坚",
+      "aToB": 5,
+      "bToA": 20,
+      "total": 25,
+      "weight": 2
+    },
+    {
+      "source": 10,
+      "target": 12,
+      "sourceLabel": "杨凝式",
+      "targetLabel": "黄庭坚",
+      "aToB": 0,
+      "bToA": 24,
+      "total": 24,
+      "weight": 2
+    },
+    {
+      "source": 2,
+      "target": 13,
+      "sourceLabel": "王羲之",
+      "targetLabel": "米芾",
+      "aToB": 0,
+      "bToA": 21,
+      "total": 21,
+      "weight": 2
+    },
+    {
+      "source": 7,
+      "target": 12,
+      "sourceLabel": "怀素",
+      "targetLabel": "黄庭坚",
+      "aToB": 0,
+      "bToA": 21,
+      "total": 21,
+      "weight": 2
+    },
+    {
+      "source": 6,
+      "target": 11,
+      "sourceLabel": "张旭",
+      "targetLabel": "苏轼",
+      "aToB": 9,
+      "bToA": 10,
+      "total": 19,
+      "weight": 2
+    },
+    {
+      "source": 14,
+      "target": 12,
+      "sourceLabel": "蔡襄",
+      "targetLabel": "黄庭坚",
+      "aToB": 0,
+      "bToA": 19,
+      "total": 19,
+      "weight": 2
+    },
+    {
+      "source": 3,
+      "target": 13,
+      "sourceLabel": "王献之",
+      "targetLabel": "米芾",
+      "aToB": 0,
+      "bToA": 16,
+      "total": 16,
+      "weight": 2
+    },
+    {
+      "source": 3,
+      "target": 11,
+      "sourceLabel": "王献之",
+      "targetLabel": "苏轼",
+      "aToB": 0,
+      "bToA": 15,
+      "total": 15,
+      "weight": 2
+    },
+    {
+      "source": 1,
+      "target": 12,
+      "sourceLabel": "钟繇",
+      "targetLabel": "黄庭坚",
+      "aToB": 0,
+      "bToA": 14,
+      "total": 14,
+      "weight": 2
+    },
+    {
+      "source": 3,
+      "target": 12,
+      "sourceLabel": "王献之",
+      "targetLabel": "黄庭坚",
+      "aToB": 0,
+      "bToA": 13,
+      "total": 13,
+      "weight": 2
+    },
+    {
+      "source": 7,
+      "target": 11,
+      "sourceLabel": "怀素",
+      "targetLabel": "苏轼",
+      "aToB": 0,
+      "bToA": 12,
+      "total": 12,
+      "weight": 2
+    },
+    {
+      "source": 11,
+      "target": 5,
+      "sourceLabel": "苏轼",
+      "targetLabel": "褚遂良",
+      "aToB": 12,
+      "bToA": 0,
+      "total": 12,
+      "weight": 2
+    },
+    {
+      "source": 13,
+      "target": 8,
+      "sourceLabel": "米芾",
+      "targetLabel": "颜真卿",
+      "aToB": 11,
+      "bToA": 0,
+      "total": 11,
+      "weight": 2
+    },
+    {
+      "source": 19,
+      "target": 11,
+      "sourceLabel": "文徵明",
+      "targetLabel": "苏轼",
+      "aToB": 11,
+      "bToA": 0,
+      "total": 11,
+      "weight": 2
+    },
+    {
+      "source": 6,
+      "target": 13,
+      "sourceLabel": "张旭",
+      "targetLabel": "米芾",
+      "aToB": 0,
+      "bToA": 10,
+      "total": 10,
+      "weight": 2
+    },
+    {
+      "source": 11,
+      "target": 1,
+      "sourceLabel": "苏轼",
+      "targetLabel": "钟繇",
+      "aToB": 10,
+      "bToA": 0,
+      "total": 10,
+      "weight": 2
+    },
+    {
+      "source": 13,
+      "target": 5,
+      "sourceLabel": "米芾",
+      "targetLabel": "褚遂良",
+      "aToB": 10,
+      "bToA": 0,
+      "total": 10,
+      "weight": 2
+    },
+    {
+      "source": 24,
+      "target": 8,
+      "sourceLabel": "何绍基",
+      "targetLabel": "颜真卿",
+      "aToB": 10,
+      "bToA": 0,
+      "total": 10,
+      "weight": 2
+    },
+    {
+      "source": 4,
+      "target": 12,
+      "sourceLabel": "欧阳询",
+      "targetLabel": "黄庭坚",
+      "aToB": 0,
+      "bToA": 9,
+      "total": 9,
+      "weight": 1
+    },
+    {
+      "source": 4,
+      "target": 13,
+      "sourceLabel": "欧阳询",
+      "targetLabel": "米芾",
+      "aToB": 0,
+      "bToA": 9,
+      "total": 9,
+      "weight": 1
+    },
+    {
+      "source": 24,
+      "target": 2,
+      "sourceLabel": "何绍基",
+      "targetLabel": "王羲之",
+      "aToB": 9,
+      "bToA": 0,
+      "total": 9,
+      "weight": 1
+    },
+    {
+      "source": 24,
+      "target": 3,
+      "sourceLabel": "何绍基",
+      "targetLabel": "王献之",
+      "aToB": 9,
+      "bToA": 0,
+      "total": 9,
+      "weight": 1
+    },
+    {
+      "source": 9,
+      "target": 11,
+      "sourceLabel": "柳公权",
+      "targetLabel": "苏轼",
+      "aToB": 0,
+      "bToA": 8,
+      "total": 8,
+      "weight": 1
+    },
+    {
+      "source": 9,
+      "target": 13,
+      "sourceLabel": "柳公权",
+      "targetLabel": "米芾",
+      "aToB": 0,
+      "bToA": 8,
+      "total": 8,
+      "weight": 1
+    },
+    {
+      "source": 16,
+      "target": 17,
+      "sourceLabel": "赵孟頫",
+      "targetLabel": "鲜于枢",
+      "aToB": 8,
+      "bToA": 0,
+      "total": 8,
+      "weight": 1
+    },
+    {
+      "source": 19,
+      "target": 20,
+      "sourceLabel": "文徵明",
+      "targetLabel": "祝允明",
+      "aToB": 2,
+      "bToA": 6,
+      "total": 8,
+      "weight": 1
+    },
+    {
+      "source": 24,
+      "target": 22,
+      "sourceLabel": "何绍基",
+      "targetLabel": "傅山",
+      "aToB": 8,
+      "bToA": 0,
+      "total": 8,
+      "weight": 1
+    },
+    {
+      "source": 2,
+      "target": 1,
+      "sourceLabel": "王羲之",
+      "targetLabel": "钟繇",
+      "aToB": 6,
+      "bToA": 1,
+      "total": 7,
+      "weight": 1
+    },
+    {
+      "source": 6,
+      "target": 16,
+      "sourceLabel": "张旭",
+      "targetLabel": "赵孟頫",
+      "aToB": 7,
+      "bToA": 0,
+      "total": 7,
+      "weight": 1
+    },
+    {
+      "source": 7,
+      "target": 13,
+      "sourceLabel": "怀素",
+      "targetLabel": "米芾",
+      "aToB": 1,
+      "bToA": 6,
+      "total": 7,
+      "weight": 1
+    },
+    {
+      "source": 20,
+      "target": 16,
+      "sourceLabel": "祝允明",
+      "targetLabel": "赵孟頫",
+      "aToB": 7,
+      "bToA": 0,
+      "total": 7,
+      "weight": 1
+    },
+    {
+      "source": 9,
+      "target": 12,
+      "sourceLabel": "柳公权",
+      "targetLabel": "黄庭坚",
+      "aToB": 0,
+      "bToA": 6,
+      "total": 6,
+      "weight": 1
+    },
+    {
+      "source": 11,
+      "target": 15,
+      "sourceLabel": "苏轼",
+      "targetLabel": "赵佶",
+      "aToB": 2,
+      "bToA": 4,
+      "total": 6,
+      "weight": 1
+    },
+    {
+      "source": 11,
+      "target": 21,
+      "sourceLabel": "苏轼",
+      "targetLabel": "董其昌",
+      "aToB": 0,
+      "bToA": 6,
+      "total": 6,
+      "weight": 1
+    },
+    {
+      "source": 14,
+      "target": 8,
+      "sourceLabel": "蔡襄",
+      "targetLabel": "颜真卿",
+      "aToB": 6,
+      "bToA": 0,
+      "total": 6,
+      "weight": 1
+    },
+    {
+      "source": 15,
+      "target": 12,
+      "sourceLabel": "赵佶",
+      "targetLabel": "黄庭坚",
+      "aToB": 6,
+      "bToA": 0,
+      "total": 6,
+      "weight": 1
+    },
+    {
+      "source": 2,
+      "target": 14,
+      "sourceLabel": "王羲之",
+      "targetLabel": "蔡襄",
+      "aToB": 0,
+      "bToA": 5,
+      "total": 5,
+      "weight": 1
+    },
+    {
+      "source": 3,
+      "target": 2,
+      "sourceLabel": "王献之",
+      "targetLabel": "王羲之",
+      "aToB": 0,
+      "bToA": 5,
+      "total": 5,
+      "weight": 1
+    },
+    {
+      "source": 4,
+      "target": 11,
+      "sourceLabel": "欧阳询",
+      "targetLabel": "苏轼",
+      "aToB": 0,
+      "bToA": 5,
+      "total": 5,
+      "weight": 1
+    },
+    {
+      "source": 5,
+      "target": 12,
+      "sourceLabel": "褚遂良",
+      "targetLabel": "黄庭坚",
+      "aToB": 0,
+      "bToA": 5,
+      "total": 5,
+      "weight": 1
+    },
+    {
+      "source": 10,
+      "target": 11,
+      "sourceLabel": "杨凝式",
+      "targetLabel": "苏轼",
+      "aToB": 0,
+      "bToA": 5,
+      "total": 5,
+      "weight": 1
+    },
+    {
+      "source": 13,
+      "target": 14,
+      "sourceLabel": "米芾",
+      "targetLabel": "蔡襄",
+      "aToB": 5,
+      "bToA": 0,
+      "total": 5,
+      "weight": 1
+    },
+    {
+      "source": 1,
+      "target": 8,
+      "sourceLabel": "钟繇",
+      "targetLabel": "颜真卿",
+      "aToB": 0,
+      "bToA": 4,
+      "total": 4,
+      "weight": 1
+    },
+    {
+      "source": 6,
+      "target": 14,
+      "sourceLabel": "张旭",
+      "targetLabel": "蔡襄",
+      "aToB": 1,
+      "bToA": 3,
+      "total": 4,
+      "weight": 1
+    },
+    {
+      "source": 2,
+      "target": 8,
+      "sourceLabel": "王羲之",
+      "targetLabel": "颜真卿",
+      "aToB": 0,
+      "bToA": 3,
+      "total": 3,
+      "weight": 1
+    },
+    {
+      "source": 2,
+      "target": 20,
+      "sourceLabel": "王羲之",
+      "targetLabel": "祝允明",
+      "aToB": 0,
+      "bToA": 3,
+      "total": 3,
+      "weight": 1
+    },
+    {
+      "source": 7,
+      "target": 8,
+      "sourceLabel": "怀素",
+      "targetLabel": "颜真卿",
+      "aToB": 0,
+      "bToA": 3,
+      "total": 3,
+      "weight": 1
+    },
+    {
+      "source": 9,
+      "target": 14,
+      "sourceLabel": "柳公权",
+      "targetLabel": "蔡襄",
+      "aToB": 0,
+      "bToA": 3,
+      "total": 3,
+      "weight": 1
+    },
+    {
+      "source": 10,
+      "target": 13,
+      "sourceLabel": "杨凝式",
+      "targetLabel": "米芾",
+      "aToB": 0,
+      "bToA": 3,
+      "total": 3,
+      "weight": 1
+    },
+    {
+      "source": 13,
+      "target": 17,
+      "sourceLabel": "米芾",
+      "targetLabel": "鲜于枢",
+      "aToB": 2,
+      "bToA": 1,
+      "total": 3,
+      "weight": 1
+    },
+    {
+      "source": 14,
+      "target": 1,
+      "sourceLabel": "蔡襄",
+      "targetLabel": "钟繇",
+      "aToB": 3,
+      "bToA": 0,
+      "total": 3,
+      "weight": 1
+    },
+    {
+      "source": 24,
+      "target": 19,
+      "sourceLabel": "何绍基",
+      "targetLabel": "文徵明",
+      "aToB": 3,
+      "bToA": 0,
+      "total": 3,
+      "weight": 1
+    },
+    {
+      "source": 2,
+      "target": 16,
+      "sourceLabel": "王羲之",
+      "targetLabel": "赵孟頫",
+      "aToB": 0,
+      "bToA": 2,
+      "total": 2,
+      "weight": 1
+    },
+    {
+      "source": 2,
+      "target": 21,
+      "sourceLabel": "王羲之",
+      "targetLabel": "董其昌",
+      "aToB": 0,
+      "bToA": 2,
+      "total": 2,
+      "weight": 1
+    },
+    {
+      "source": 3,
+      "target": 14,
+      "sourceLabel": "王献之",
+      "targetLabel": "蔡襄",
+      "aToB": 0,
+      "bToA": 2,
+      "total": 2,
+      "weight": 1
+    },
+    {
+      "source": 3,
+      "target": 20,
+      "sourceLabel": "王献之",
+      "targetLabel": "祝允明",
+      "aToB": 0,
+      "bToA": 2,
+      "total": 2,
+      "weight": 1
+    },
+    {
+      "source": 6,
+      "target": 8,
+      "sourceLabel": "张旭",
+      "targetLabel": "颜真卿",
+      "aToB": 0,
+      "bToA": 2,
+      "total": 2,
+      "weight": 1
+    },
+    {
+      "source": 13,
+      "target": 1,
+      "sourceLabel": "米芾",
+      "targetLabel": "钟繇",
+      "aToB": 2,
+      "bToA": 0,
+      "total": 2,
+      "weight": 1
+    },
+    {
+      "source": 13,
+      "target": 21,
+      "sourceLabel": "米芾",
+      "targetLabel": "董其昌",
+      "aToB": 0,
+      "bToA": 2,
+      "total": 2,
+      "weight": 1
+    },
+    {
+      "source": 14,
+      "target": 5,
+      "sourceLabel": "蔡襄",
+      "targetLabel": "褚遂良",
+      "aToB": 2,
+      "bToA": 0,
+      "total": 2,
+      "weight": 1
+    },
+    {
+      "source": 19,
+      "target": 8,
+      "sourceLabel": "文徵明",
+      "targetLabel": "颜真卿",
+      "aToB": 2,
+      "bToA": 0,
+      "total": 2,
+      "weight": 1
+    },
+    {
+      "source": 21,
+      "target": 8,
+      "sourceLabel": "董其昌",
+      "targetLabel": "颜真卿",
+      "aToB": 2,
+      "bToA": 0,
+      "total": 2,
+      "weight": 1
+    },
+    {
+      "source": 21,
+      "target": 12,
+      "sourceLabel": "董其昌",
+      "targetLabel": "黄庭坚",
+      "aToB": 2,
+      "bToA": 0,
+      "total": 2,
+      "weight": 1
+    },
+    {
+      "source": 24,
+      "target": 6,
+      "sourceLabel": "何绍基",
+      "targetLabel": "张旭",
+      "aToB": 2,
+      "bToA": 0,
+      "total": 2,
+      "weight": 1
+    },
+    {
+      "source": 2,
+      "target": 5,
+      "sourceLabel": "王羲之",
+      "targetLabel": "褚遂良",
+      "aToB": 0,
+      "bToA": 1,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 2,
+      "target": 15,
+      "sourceLabel": "王羲之",
+      "targetLabel": "赵佶",
+      "aToB": 0,
+      "bToA": 1,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 2,
+      "target": 17,
+      "sourceLabel": "王羲之",
+      "targetLabel": "鲜于枢",
+      "aToB": 0,
+      "bToA": 1,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 4,
+      "target": 2,
+      "sourceLabel": "欧阳询",
+      "targetLabel": "王羲之",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 5,
+      "target": 8,
+      "sourceLabel": "褚遂良",
+      "targetLabel": "颜真卿",
+      "aToB": 0,
+      "bToA": 1,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 5,
+      "target": 17,
+      "sourceLabel": "褚遂良",
+      "targetLabel": "鲜于枢",
+      "aToB": 0,
+      "bToA": 1,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 6,
+      "target": 1,
+      "sourceLabel": "张旭",
+      "targetLabel": "钟繇",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 6,
+      "target": 2,
+      "sourceLabel": "张旭",
+      "targetLabel": "王羲之",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 6,
+      "target": 15,
+      "sourceLabel": "张旭",
+      "targetLabel": "赵佶",
+      "aToB": 0,
+      "bToA": 1,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 6,
+      "target": 17,
+      "sourceLabel": "张旭",
+      "targetLabel": "鲜于枢",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 7,
+      "target": 10,
+      "sourceLabel": "怀素",
+      "targetLabel": "杨凝式",
+      "aToB": 0,
+      "bToA": 1,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 7,
+      "target": 14,
+      "sourceLabel": "怀素",
+      "targetLabel": "蔡襄",
+      "aToB": 0,
+      "bToA": 1,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 10,
+      "target": 8,
+      "sourceLabel": "杨凝式",
+      "targetLabel": "颜真卿",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 11,
+      "target": 16,
+      "sourceLabel": "苏轼",
+      "targetLabel": "赵孟頫",
+      "aToB": 0,
+      "bToA": 1,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 11,
+      "target": 17,
+      "sourceLabel": "苏轼",
+      "targetLabel": "鲜于枢",
+      "aToB": 0,
+      "bToA": 1,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 13,
+      "target": 15,
+      "sourceLabel": "米芾",
+      "targetLabel": "赵佶",
+      "aToB": 0,
+      "bToA": 1,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 15,
+      "target": 1,
+      "sourceLabel": "赵佶",
+      "targetLabel": "钟繇",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 16,
+      "target": 12,
+      "sourceLabel": "赵孟頫",
+      "targetLabel": "黄庭坚",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 19,
+      "target": 2,
+      "sourceLabel": "文徵明",
+      "targetLabel": "王羲之",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 19,
+      "target": 3,
+      "sourceLabel": "文徵明",
+      "targetLabel": "王献之",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 19,
+      "target": 13,
+      "sourceLabel": "文徵明",
+      "targetLabel": "米芾",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 20,
+      "target": 8,
+      "sourceLabel": "祝允明",
+      "targetLabel": "颜真卿",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 20,
+      "target": 11,
+      "sourceLabel": "祝允明",
+      "targetLabel": "苏轼",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 20,
+      "target": 14,
+      "sourceLabel": "祝允明",
+      "targetLabel": "蔡襄",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 21,
+      "target": 15,
+      "sourceLabel": "董其昌",
+      "targetLabel": "赵佶",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 21,
+      "target": 16,
+      "sourceLabel": "董其昌",
+      "targetLabel": "赵孟頫",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 22,
+      "target": 12,
+      "sourceLabel": "傅山",
+      "targetLabel": "黄庭坚",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 24,
+      "target": 1,
+      "sourceLabel": "何绍基",
+      "targetLabel": "钟繇",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 24,
+      "target": 7,
+      "sourceLabel": "何绍基",
+      "targetLabel": "怀素",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 24,
+      "target": 13,
+      "sourceLabel": "何绍基",
+      "targetLabel": "米芾",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 24,
+      "target": 14,
+      "sourceLabel": "何绍基",
+      "targetLabel": "蔡襄",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 24,
+      "target": 16,
+      "sourceLabel": "何绍基",
+      "targetLabel": "赵孟頫",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    },
+    {
+      "source": 24,
+      "target": 25,
+      "sourceLabel": "何绍基",
+      "targetLabel": "赵之谦",
+      "aToB": 1,
+      "bToA": 0,
+      "total": 1,
+      "weight": 1
+    }
+  ]
+}

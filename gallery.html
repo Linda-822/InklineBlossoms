@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="墨宝展区：横向卷轴展廊、公版拓片放大与馆藏外链，以及辨迹识家、法书修复两款书法小游戏。" data-desc-zh="墨宝展区：横向卷轴展廊、公版拓片放大与馆藏外链，以及辨迹识家、法书修复两款书法小游戏。" data-desc-en="The Ink Treasury: fifty historical calligraphy works on a handscroll, zoomable public-domain rubbings, official museum links, and two easy calligraphy games linked back to the works.">
+  <title>墨宝展区 · The Ink Treasury｜墨脉梅痕</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/boot.js"></script>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body data-page="gallery" data-title-zh="墨宝展区 · The Ink Treasury｜墨脉梅痕" data-title-en="The Ink Treasury｜Inkline Blossoms">
+  <a class="skip-link" href="#main" data-i18n="common.skip">跳至正文</a>
+  <div id="siteHeader"></div>
+
+  <main id="main" class="page page--gallery">
+    <header class="page-masthead masthead--gallery">
+      <div class="shell">
+        <p class="eyebrow reveal" data-i18n="gallery.eyebrow">卷三 · 墨宝展区</p>
+        <div class="masthead-row">
+          <h1 class="reveal">
+            <span data-i18n="gallery.title">墨宝展区</span>
+            <small data-i18n="gallery.latin">THE INK TREASURY</small>
+          </h1>
+          <p class="masthead-lead reveal" data-i18n="gallery.lead">五十件历代书迹，一轴徐徐展开的墨色。悬停读其版本，点击可放大的公版拓片，或沿外链回到官方页面。</p>
+        </div>
+        <div class="masthead-actions reveal">
+          <a class="btn btn--reward btn--small" href="#games" data-i18n-aria-label="gallery.mastheadCtaAria"><span data-i18n="gallery.mastheadCta">墨戏 · 赚墨分换岁纸</span><span aria-hidden="true">↓</span></a>
+          <a class="masthead-next" href="memory.html" data-i18n-aria-label="gallery.mastheadNextAria"><span data-i18n="gallery.mastheadNext">下一站 · 留墨纪念厅</span><i aria-hidden="true">→</i></a>
+        </div>
+        <div class="history-note reveal">
+          <span class="history-note__seal" aria-hidden="true" data-i18n="gallery.historySeal">真迹</span>
+          <div>
+            <p data-i18n="gallery.historyNote">此卷所展，皆为历代书家留下的真迹与旧拓。</p>
+            <p class="history-note__small" data-i18n="gallery.historyClarify">留墨厅的吉语，是一方当代集字，不是古人的原迹。</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="gallery-section" aria-labelledby="scrollTitle">
+      <div class="shell">
+        <div class="gallery-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="gallery.scrollEyebrow">手卷 · 五十件</p>
+            <h2 id="scrollTitle" data-i18n="gallery.scrollTitle">沿一卷墨色，缓行</h2>
+          </div>
+          <div class="gallery-tools">
+            <div class="pill-filters" id="galleryFilters" role="group"></div>
+            <div class="gallery-arrows" role="group" data-i18n-aria-label="gallery.arrowsAria" aria-label="卷轴导航">
+              <button type="button" class="icon-btn" id="galleryPrev" data-i18n-aria-label="gallery.prevAria" aria-label="向左滚动画卷">←</button>
+              <button type="button" class="icon-btn" id="galleryNext" data-i18n-aria-label="gallery.nextAria" aria-label="向右滚动画卷">→</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="scroll-case reveal">
+          <div class="scroll-rod" aria-hidden="true"></div>
+          <div class="gallery-track" id="galleryTrack" tabindex="0" role="region" data-i18n-aria-label="gallery.regionAria" aria-label="横向卷轴展廊"></div>
+          <div class="scroll-rod" aria-hidden="true"></div>
+        </div>
+        <div class="gallery-progress" aria-hidden="true"><span id="galleryProgress"></span></div>
+        <p class="gallery-hint" data-i18n="gallery.scrollHint">拖动卷轴或横向滚动浏览；悬停一件作品可读版本说明。带“可放大”标记的公版拓片可在站内展开，其余馆藏保留缩略图与官方外链。</p>
+      </div>
+    </section>
+
+    <!-- 两款小游戏：共享右侧说明与毛笔旁白 -->
+    <section class="games-section" id="games" aria-labelledby="gamesTitle">
+      <div class="shell">
+        <section class="game-invite reveal" aria-labelledby="gameInviteTitle">
+          <div class="game-invite__copy">
+            <p class="eyebrow" data-i18n="gallery.rewardEyebrow">墨戏 · 以墨换纸</p>
+            <h2 id="gameInviteTitle" data-i18n="gallery.rewardTitle">答题、拼帖，攒墨分换一张新年岁纸</h2>
+            <p data-i18n="gallery.rewardLead">辨迹答对 +2 墨分，走完一轮再 +5；拼回一帖 +10。留墨厅三张岁纸任选，再以 12 / 24 / 36 墨分逐张换新。</p>
+          </div>
+          <div class="game-invite__wallet" aria-live="polite">
+            <span class="game-invite__label" data-i18n="gallery.rewardWallet">我的墨分</span>
+            <strong data-wallet-points>0</strong>
+            <span class="game-invite__unlocked" data-wallet-unlocked></span>
+          </div>
+          <a class="btn btn--reward btn--small" href="#gamePanel" data-i18n="gallery.rewardCta">入席，开局</a>
+        </section>
+        <div class="section-heading section-heading--split reveal">
+          <div>
+            <p class="eyebrow" data-i18n="gallery.gamesEyebrow">墨戏 · Ink Play</p>
+            <h2 id="gamesTitle" data-i18n="gallery.gamesTitle">看笔意，也看耐心</h2>
+          </div>
+          <p class="section-lead" data-i18n="gallery.gamesLead">两局小小的墨戏，不是考试：一轮十题，认错也可以重来；法书只剩六块，拼回去就能见到原帖。</p>
+        </div>
+
+        <div class="game-grid reveal" id="gamePanel">
+          <div class="game-panel">
+            <div class="game-tabs" role="tablist" data-i18n-aria-label="gallery.tabsAria">
+              <button class="game-tab is-active" id="tabIdentify" type="button" role="tab" aria-selected="true" aria-controls="gameIdentify" data-game-tab="identify">
+                <span class="game-tab__num">01</span><span data-i18n="gallery.tabIdentify">辨迹识家</span>
+              </button>
+              <button class="game-tab" id="tabRestore" type="button" role="tab" aria-selected="false" aria-controls="gameRestore" tabindex="-1" data-game-tab="restore">
+                <span class="game-tab__num">02</span><span data-i18n="gallery.tabRestore">法书修复</span>
+              </button>
+            </div>
+
+            <!-- 游戏一：辨迹识家 -->
+            <div class="game-view" id="gameIdentify" role="tabpanel" aria-labelledby="tabIdentify">
+              <div class="game-view__head">
+                <span class="eyebrow" data-i18n="gallery.identifyBadge">墨戏 · 一</span>
+                <h3 data-i18n="gallery.identifyTitle">辨迹识家</h3>
+                <p data-i18n="gallery.identifyDesc">看一枚单字，从三个名字里认出它出自谁手；一轮十题。不必先会读字。答出后，可以去看这位书家的馆藏原作。</p>
+              </div>
+              <div class="identify-layout" id="identifyPlay">
+                <figure class="identify-specimen">
+                  <div class="specimen-frame">
+                    <span class="specimen-mark" data-i18n="gallery.specimenMark">局部</span>
+                    <img id="identifyImage" alt="">
+                  </div>
+                  <figcaption id="identifyCaption"></figcaption>
+                </figure>
+                <div class="identify-main">
+                  <p class="identify-prompt" id="identifyPrompt" data-i18n="gallery.identifyPrompt">看笔意：这一笔，出自谁手？</p>
+                  <div class="option-grid" id="identifyOptions" role="group"></div>
+                  <div class="game-feedback" id="identifyFeedback" hidden aria-live="polite"></div>
+                  <div class="game-actions">
+                    <button class="btn btn--ghost btn--small" id="identifyHint" type="button"><span data-i18n="gallery.hintButton">听讲解员提示</span><span aria-hidden="true">◌</span></button>
+                    <button class="btn btn--primary btn--small" id="identifyNext" type="button" hidden data-i18n="gallery.nextQuestion">下一题</button>
+                  </div>
+                  <div class="game-status">
+                    <p id="identifyScore" aria-live="polite"></p>
+                    <p class="game-hint" id="gameHintIdentify" data-i18n="gallery.identifyHintInitial">提示会出现在这里；也可以点“听讲解员提示”。</p>
+                  </div>
+                </div>
+              </div>
+              <div class="identify-result" id="identifyResult" hidden>
+                <p class="eyebrow" data-i18n="gallery.identifyRoundDone">本轮结束</p>
+                <h4 id="identifyResultTitle" data-i18n="gallery.identifyRoundResultTitle">十题已毕</h4>
+                <p class="identify-result__score" id="identifyResultScore"></p>
+                <p id="identifyResultText"></p>
+                <div class="game-actions">
+                  <button class="btn btn--primary btn--small" id="identifyAgain" type="button" data-i18n="gallery.identifyAgain">再来一轮</button>
+                  <button class="btn btn--ghost btn--small" type="button" data-open-records><span data-i18n="gallery.recordsButton">查看战绩</span></button>
+                  <a class="btn btn--ghost btn--small" href="network.html"><span data-i18n="gallery.identifyToAtlas">去梅谱看这些书家</span><span aria-hidden="true">→</span></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- 游戏二：法书修复 -->
+            <div class="game-view" id="gameRestore" role="tabpanel" aria-labelledby="tabRestore" hidden>
+              <div class="game-view__head">
+                <span class="eyebrow" data-i18n="gallery.restoreBadge">墨戏 · 二</span>
+                <h3 data-i18n="gallery.restoreTitle">法书修复</h3>
+                <p data-i18n="gallery.restoreDesc">选一张法书，六块字迹被打乱。交换任意两块，让法书归位；拼好后可以回到这幅原帖。</p>
+              </div>
+              <div class="restore-picker">
+                <label for="restoreWorkSelect" data-i18n="gallery.restoreChooseLabel">换一张法书</label>
+                <div class="select-wrap"><select id="restoreWorkSelect" aria-label="选择另一张法书来修复" data-i18n-aria-label="gallery.restoreChooseAria"></select></div>
+              </div>
+              <div class="restore-layout">
+                <div class="restore-board-wrap">
+                  <p class="restore-source" id="restoreSource"></p>
+                  <figure class="restore-reference" id="restoreReference" hidden>
+                    <img id="restoreReferenceImg" alt="">
+                    <figcaption data-i18n="gallery.restoreReference">原帖参照</figcaption>
+                  </figure>
+                  <div class="puzzle-board" id="puzzleBoard" role="grid" data-i18n-aria-label="gallery.puzzleAria" aria-label="六块法书拼图"></div>
+                </div>
+                <div class="restore-info">
+                  <p class="restore-prompt" id="restorePrompt" data-i18n="gallery.restorePrompt">点选两块，交换位置。</p>
+                  <div class="game-feedback" id="restoreFeedback" hidden aria-live="polite"></div>
+                  <div class="restore-stats">
+                    <span id="restoreMoves"></span>
+                    <span id="restoreCheck"></span>
+                  </div>
+                  <div class="game-actions">
+                    <button class="btn btn--ghost btn--small" id="restoreHint" type="button"><span data-i18n="gallery.hintButton">听讲解员提示</span><span aria-hidden="true">◌</span></button>
+                    <button class="btn btn--ghost btn--small" id="restoreShuffle" type="button" data-i18n="gallery.restoreReshuffle">重新打乱</button>
+                  </div>
+                  <p class="game-hint" id="gameHintRestore" data-i18n="gallery.restoreHintInitial">先找转折明显的一块，再顺着笔势接下一块。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="game-guide">
+            <p class="eyebrow" data-i18n="gallery.guideEyebrow">墨戏笺</p>
+            <h3 data-i18n="gallery.guideTitle">怎样玩</h3>
+            <p data-i18n="gallery.guideText">辨迹识家：看笔意，从三个名字里认出字迹的主人，不必先会读字；一轮十题。法书修复：交换六块拼图的两块，把被打乱的法书拼回去。两局答完、拼完后，都能回到相关原作。</p>
+            <div class="game-guide__callout">
+              <span class="guide-brush-mark" aria-hidden="true" data-i18n="gallery.guideBrushMark">笔</span>
+              <div>
+                <h4 data-i18n="gallery.guideBubbleTitle">毛笔会提示</h4>
+                <p data-i18n="gallery.guideBubbleText">选错也没关系。点“听讲解员提示”，或拖动任意角落的毛笔旁白——它只给线索，不直接报答案。</p>
+              </div>
+            </div>
+            <p class="game-guide__small" data-i18n="gallery.guideNote">展区所陈，是历代真迹与旧拓；留墨厅所集，是今人的风格游戏。</p>
+            <div class="game-records-launch">
+              <button class="btn btn--ghost btn--small" id="openRecords" type="button" data-open-records><span data-i18n="gallery.recordsButton">查看战绩</span><span aria-hidden="true">→</span></button>
+              <p class="game-records-teaser" id="gameRecordsTeaser"></p>
+            </div>
+            <div class="game-guide__ornament" aria-hidden="true"><i></i><i></i><i></i></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey-band" aria-labelledby="journeyGalleryTitle">
+      <div class="shell journey-band__inner">
+        <div class="journey-band__copy reveal">
+          <p class="eyebrow" data-i18n="journey.galleryEyebrow">下一站 · 留墨纪念厅</p>
+          <h2 id="journeyGalleryTitle" data-i18n="journey.galleryTitle">看过真迹，把吉语带回自己的岁纸</h2>
+          <p data-i18n="journey.galleryLead">在留墨纪念厅，选一句羊年吉语、一位书家和一个书风；单字会排成竖行，落在一张 9:19 的岁纸上，可保存为 PNG。</p>
+        </div>
+        <a class="btn btn--primary btn--large journey-band__cta" href="memory.html"><span data-i18n="journey.galleryCta">进入留墨纪念厅</span><span class="btn__arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 拓片站内放大预览；只有 access=zoom 的公版拓片会打开此层 -->
+  <dialog class="work-dialog" id="workDialog" aria-labelledby="workDialogTitle">
+    <button class="dialog-close" id="workDialogClose" type="button" data-i18n-aria-label="gallery.dialogClose" aria-label="关闭">×</button>
+    <div id="workDialogBody"></div>
+  </dialog>
+
+  <!-- 墨戏战绩：只保存在这台浏览器里 -->
+  <dialog class="work-dialog records-dialog" id="recordsDialog" aria-labelledby="recordsTitle">
+    <button class="dialog-close" id="recordsClose" type="button" data-i18n-aria-label="gallery.dialogClose" aria-label="关闭">×</button>
+    <div class="records-dialog__body">
+      <p class="eyebrow" data-i18n="gallery.recordsEyebrow">笔墨为证</p>
+      <h2 id="recordsTitle" data-i18n="gallery.recordsTitle">墨戏战绩</h2>
+      <p class="records-dialog__intro" data-i18n="gallery.recordsIntro">每一题、每一幅，旁白都替你记着。</p>
+      <div class="records-wallet">
+        <span class="records-wallet__label" data-i18n="gallery.rewardWallet">我的墨分</span>
+        <strong data-wallet-points>0</strong>
+        <span data-wallet-unlocked></span>
+        <a class="text-link records-wallet__go" href="memory.html#memoryStep3"><span data-i18n="gallery.rewardWalletGo">去留墨厅兑换岁纸</span><span aria-hidden="true">→</span></a>
+      </div>
+      <div id="recordsBody"></div>
+      <p class="records-dialog__local" data-i18n="gallery.recordsLocalNote">这份战绩只留在此浏览器，不上传。</p>
+      <button class="btn btn--ghost btn--small records-dialog__clear" id="recordsClear" type="button" data-i18n="gallery.recordsClear">清空战绩</button>
+    </div>
+  </dialog>
+
+  <footer id="siteFooter" class="site-footer"></footer>
+
+  <script defer src="assets/js/data-bundle.js"></script>
+  <script defer src="assets/js/i18n.js"></script>
+  <script defer src="assets/js/common.js"></script>
+  <script defer src="assets/js/gallery.js"></script>
+</body>
+</html>

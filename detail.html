@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="书家个人详情：公版书家画像、生平、代表作与述及关系。" data-desc-zh="书家个人详情：公版书家画像、生平、代表作与述及关系。" data-desc-en="Calligrapher&#x27;s dossier: public-domain portrait, bilingual biography, representative works and directed citation relations.">
+  <title>书家档案｜墨脉梅痕</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/boot.js"></script>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body data-page="detail" data-title-zh="书家档案｜墨脉梅痕" data-title-en="Calligrapher's Dossier｜Inkline Blossoms">
+  <a class="skip-link" href="#main" data-i18n="common.skip">跳至正文</a>
+  <div id="siteHeader"></div>
+
+  <main id="main" class="page page--detail">
+    <div class="detail-loading" id="detailLoading">
+      <span class="ink-loader" aria-hidden="true"></span>
+      <span data-i18n="common.loading">墨迹未干……</span>
+    </div>
+    <div class="detail-error shell" id="detailError" hidden>
+      <p class="eyebrow" data-i18n="detail.errorEyebrow">空页</p>
+      <h1 data-i18n="detail.errorTitle">这一页尚在纸外</h1>
+      <p data-i18n="detail.errorDesc">没有找到对应的书家。可能链接已经改变，或编号不在本次数据集中。</p>
+      <a class="btn btn--primary" href="network.html"><span data-i18n="detail.backAtlas">返回梅谱花厅</span><span aria-hidden="true">→</span></a>
+    </div>
+    <div id="detailContent" hidden></div>
+  </main>
+
+  <!-- 源链接为空的作品只在站内打开此预览；当前数据集的作品均有官方链接 -->
+  <dialog class="work-dialog local-dialog" id="localPreviewDialog" aria-labelledby="localPreviewTitle">
+    <button class="dialog-close" id="localPreviewClose" type="button" data-i18n-aria-label="common.close" aria-label="关闭">×</button>
+    <div id="localPreviewBody"></div>
+  </dialog>
+
+  <footer id="siteFooter" class="site-footer"></footer>
+
+  <script defer src="assets/js/data-bundle.js"></script>
+  <script defer src="assets/js/i18n.js"></script>
+  <script defer src="assets/js/common.js"></script>
+  <script defer src="assets/js/detail.js"></script>
+</body>
+</html>

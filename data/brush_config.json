@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "titleZh": "拟人毛笔讲解员",
+    "titleEn": "Personified Brush Guides",
+    "noteZh": "毛笔只代表书体笔性，不关联特定书法家。",
+    "noteEn": "Each brush embodies a script's temperament; it is not tied to any particular calligrapher.",
+    "defaultBrush": "langhao"
+  },
+  "brushes": [
+    {
+      "id": "langhao",
+      "nameZh": "狼毫",
+      "nameEn": "Wolfhair",
+      "titleZh": "利落小队长",
+      "titleEn": "The Decisive Captain",
+      "scriptsZh": "行书 · 草书",
+      "scriptsEn": "Running · Cursive",
+      "scriptListZh": [
+        "行书",
+        "草书"
+      ],
+      "scriptListEn": [
+        "Running script",
+        "Cursive script"
+      ],
+      "personalityZh": "果断、好胜、执行力强，说话简短，做事不拖泥带水",
+      "personalityEn": "Decisive, competitive and quick to act; brief of speech and never one to drag his feet.",
+      "flawZh": "性子有点急，容易因为写歪一笔而较真",
+      "flawEn": "A little impatient, and easily put out by a single stray stroke.",
+      "catchphraseZh": "别磨蹭，落墨！",
+      "catchphraseEn": "No dawdling — let the ink fall!",
+      "cheerZh": "干脆利落，漂亮！",
+      "cheerEn": "Clean and decisive—beautifully done!",
+      "dailyZh": "喜欢练行书和草书，是队伍里负责喊口号、催大家交作业的那个",
+      "dailyEn": "At home in running and cursive scripts, he shouts the rallying cry and keeps the whole team moving.",
+      "image": "assets/img/brush-langhao.jpg",
+      "color": "#8E2943",
+      "tint": "#F2E5E9"
+    },
+    {
+      "id": "zihao",
+      "nameZh": "紫毫",
+      "nameEn": "Purplehair",
+      "titleZh": "清冷小天才",
+      "titleEn": "The Cool Prodigy",
+      "scriptsZh": "楷书",
+      "scriptsEn": "Regular",
+      "scriptListZh": [
+        "楷书"
+      ],
+      "scriptListEn": [
+        "Regular script"
+      ],
+      "personalityZh": "安静、敏锐、完美主义，看起来不好接近，其实内心很细腻",
+      "personalityEn": "Quiet, sharp and perfectionist; he looks distant, yet is deeply attentive within.",
+      "flawZh": "嘴硬，被夸时会假装不在意，其实偷偷开心很久",
+      "flawEn": "Proud and stubborn: when praised he pretends not to care, then secretly glows for ages.",
+      "catchphraseZh": "嗯…… 还差一点。",
+      "catchphraseEn": "Hmm… not quite there yet.",
+      "cheerZh": "嗯……这一步，很稳。",
+      "cheerEn": "Hmm… a steady hand indeed.",
+      "dailyZh": "喜欢小楷和精细笔画，经常默默帮大家修正歪掉的线条",
+      "dailyEn": "Fond of small regular script and delicate strokes; he quietly fixes crooked lines for the others.",
+      "image": "assets/img/brush-zihao.jpg",
+      "color": "#3E3F3F",
+      "tint": "#EBE9E5"
+    },
+    {
+      "id": "yanghao",
+      "nameZh": "羊毫",
+      "nameEn": "Sheephair",
+      "titleZh": "软萌治愈家",
+      "titleEn": "The Gentle Healer",
+      "scriptsZh": "隶书",
+      "scriptsEn": "Clerical",
+      "scriptListZh": [
+        "隶书"
+      ],
+      "scriptListEn": [
+        "Clerical script"
+      ],
+      "personalityZh": "温柔、松弛、共情力强，最会照顾其他小精灵",
+      "personalityEn": "Gentle, unhurried and deeply empathetic; the first to look after the other little spirits.",
+      "flawZh": "有点慢热和纠结，遇到冲突会想先躲起来",
+      "flawEn": "Slow to warm up and prone to second-guessing; when conflict arises, he wants to hide first.",
+      "catchphraseZh": "慢慢来，也很好呀。",
+      "catchphraseEn": "Take your time. That's lovely too.",
+      "cheerZh": "慢慢来，也做得很美呀。",
+      "cheerEn": "Slow and sure—a lovely finish.",
+      "dailyZh": "喜欢写饱满圆润的大字，擅长泡热墨、整理宣纸和安慰委屈的朋友",
+      "dailyEn": "Loves plump, rounded characters; he makes warm ink, sorts the paper and comforts the downcast.",
+      "image": "assets/img/brush-yanghao.jpg",
+      "color": "#7A5961",
+      "tint": "#F1E7E9"
+    },
+    {
+      "id": "jianhao",
+      "nameZh": "兼毫",
+      "nameEn": "Mixedhair",
+      "titleZh": "圆融协调者",
+      "titleEn": "The Harmonious Diplomat",
+      "scriptsZh": "篆书",
+      "scriptsEn": "Seal",
+      "scriptListZh": [
+        "篆书"
+      ],
+      "scriptListEn": [
+        "Seal script"
+      ],
+      "personalityZh": "开朗、灵活、适应力强，是团队里的社交担当",
+      "personalityEn": "Cheerful, flexible and adaptable; the social connector of the whole team.",
+      "flawZh": "选择困难，什么都想试一下，偶尔会忙得团团转",
+      "flawEn": "Can't choose: he wants to try everything, and sometimes spins in circles trying to do it all.",
+      "catchphraseZh": "刚柔并济，懂不懂？",
+      "catchphraseEn": "Firm and yielding, both in one — get it?",
+      "cheerZh": "刚柔相济，恰到好处！",
+      "cheerEn": "Firm and yielding—just right!",
+      "dailyZh": "各种书体都能接，负责调和狼毫的急躁和羊毫的慢节奏",
+      "dailyEn": "Takes on every script; he smooths Wolfhair's haste and Sheephair's slow tempo.",
+      "image": "assets/img/brush-jianhao.jpg",
+      "color": "#5B4A4C",
+      "tint": "#ECE5E2"
+    }
+  ]
+}

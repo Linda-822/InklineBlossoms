@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="梅谱花厅：从一枝墨梅的短片走进二十五位书家的关系图谱，附简短读图小注。" data-desc-zh="梅谱花厅：从一枝墨梅的短片走进二十五位书家的关系图谱，附简短读图小注。" data-desc-en="The Blossom Atlas: enter a plum-blossom network of 25 Chinese calligraphers through a short ink-plum film, with simple reading notes.">
+  <title>梅谱花厅 · The Blossom Atlas｜墨脉梅痕</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/boot.js"></script>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body data-page="network" data-title-zh="梅谱花厅 · The Blossom Atlas｜墨脉梅痕" data-title-en="The Blossom Atlas｜Inkline Blossoms">
+  <a class="skip-link" href="#main" data-i18n="common.skip">跳至正文</a>
+  <div id="siteHeader"></div>
+
+  <!-- 引子：从远枝推进到近花，再淡入梅谱。视频已裁去原素材的水印区域。 -->
+  <section class="intro-film" id="introFilm" role="dialog" aria-modal="true" aria-labelledby="introFilmTitle" aria-describedby="introReelSummary" hidden>
+    <div class="intro-film__screen">
+      <video id="introVideo" class="intro-film__video" preload="auto" muted playsinline poster="assets/img/plum-intro-poster.jpg" aria-label="墨梅从远枝推进到近花的无声动画" data-i18n-aria-label="network.introVideoAria">
+        <source src="assets/video/plum-intro.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="intro-reel" id="introReel" aria-hidden="true"></div>
+    <div class="intro-film__progress" aria-hidden="true"><i id="introProgress"></i></div>
+    <div class="intro-film__inner">
+      <div class="intro-film__head">
+        <span class="intro-film__seal" aria-hidden="true">引</span>
+        <p class="eyebrow" data-i18n="network.introEyebrow">梅谱花厅 · 引子</p>
+        <h2 id="introFilmTitle" data-i18n="network.introTitle">一枝墨梅，引你入谱</h2>
+      </div>
+      <div class="intro-film__foot">
+        <button class="btn btn--ghost btn--small intro-film__skip" id="introSkip" type="button"><span data-i18n="network.introSkip">跳过引子，直接入谱</span><span aria-hidden="true">→</span></button>
+      </div>
+      <p class="sr-only" id="introReelSummary" data-i18n="network.introReelSummary">引子中放映六件墨宝：王羲之《兰亭序》、怀素《自叙帖》、颜真卿《多宝塔感应碑》、赵孟頫《洛神赋》、文徵明《赤壁赋》、何绍基《题画梅》。</p>
+    </div>
+  </section>
+
+  <main id="main" class="page page--network">
+    <header class="page-masthead masthead--network">
+      <div class="shell">
+        <p class="eyebrow reveal" data-i18n="network.eyebrow">卷二 · 梅谱花厅</p>
+        <div class="masthead-row">
+          <h1 class="reveal">
+            <span data-i18n="network.title">梅谱花厅</span>
+            <small data-i18n="network.latin">THE BLOSSOM ATLAS</small>
+          </h1>
+          <p class="masthead-lead reveal" data-i18n="network.lead">二十五位书家是一树梅：花瓣是被提及的人，枝间的线是彼此的述及。轻触花瓣，便读到一位书家的故事。</p>
+        </div>
+        <div class="masthead-actions reveal">
+          <a class="masthead-next" href="gallery.html" data-i18n-aria-label="network.mastheadCtaAria" aria-label="下一站：进入墨宝展区">
+            <span data-i18n="network.mastheadCta">下一站 · 墨宝展区</span><i aria-hidden="true">→</i>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <section class="network-section" aria-label="关系网络" data-i18n-aria-label="network.sectionAria">
+      <div class="shell network-layout">
+        <aside class="network-side reveal" data-i18n-aria-label="network.sideAria" aria-label="筛选与网络指标">
+          <div class="side-block">
+            <p class="side-label" data-i18n="network.filterLabel">按朝代筛选</p>
+            <div class="filter-list" id="dynastyFilter" role="group"></div>
+            <p class="filter-count" id="filterCount" aria-live="polite"></p>
+          </div>
+
+          <div class="side-block">
+            <p class="side-label" data-i18n="network.readLegend">读图小注</p>
+            <ul class="legend-list">
+              <li><span class="legend-petal" aria-hidden="true"></span><span data-i18n="network.legendSize">花瓣越大，被提及得越多</span></li>
+              <li><span class="legend-weight" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n="network.legendWeight">线越粗，两位书家互述越多</span></li>
+              <li><span class="legend-zero" aria-hidden="true">0°</span><span data-i18n="network.legendZero">“0°”表示数据里暂未收录其互述</span></li>
+            </ul>
+          </div>
+
+          <div class="side-block side-insight">
+            <p data-i18n="network.insightShort">这些花簇不是七个封闭的小圈子：跨群的述及，比同群更多。</p>
+          </div>
+
+          <p class="side-counts" id="networkCounts" aria-live="polite"></p>
+
+          <button class="btn btn--ghost btn--small side-reset" id="resetView" type="button">
+            <span aria-hidden="true">↺</span><span data-i18n="network.resetView">重置视角</span>
+          </button>
+        </aside>
+
+        <div class="network-stage wrap reveal">
+          <div class="network-stage__bar">
+            <div class="stage-title">
+              <span class="stage-kicker" data-i18n="network.stageKicker">一树二十五花</span>
+              <span class="stage-hint" data-i18n="network.stageHint">拖动 · 滚轮缩放 · 悬停花瓣 · 点击入园</span>
+            </div>
+            <div class="stage-controls" role="group" data-i18n-aria-label="network.controlsAria" aria-label="画布控制">
+              <button type="button" id="replayIntro" class="intro-replay" data-i18n-aria-label="network.replayIntroAria" aria-label="重播梅开引子动画"><span aria-hidden="true">↻</span><span data-i18n="network.replayIntro">重温梅开</span></button>
+              <span class="stage-controls__rule" aria-hidden="true"></span>
+              <button type="button" id="zoomOut" class="icon-btn" data-i18n-aria-label="network.zoomOutAria" aria-label="缩小">−</button>
+              <button type="button" id="zoomIn" class="icon-btn" data-i18n-aria-label="network.zoomInAria" aria-label="放大">+</button>
+              <button type="button" id="fitView" class="icon-btn icon-btn--fit" data-i18n-aria-label="network.fitAria" aria-label="适应画布">⌂</button>
+            </div>
+          </div>
+
+          <div class="network-canvas" id="networkCanvas" aria-busy="true">
+            <svg id="plumNetwork" viewBox="0 0 1200 760" role="group" data-i18n-aria-label="network.svgAria" aria-label="二十五位书家的梅花关系网络" preserveAspectRatio="xMidYMid meet"></svg>
+            <div class="network-tooltip" id="networkTooltip" hidden role="tooltip"></div>
+            <div class="network-loading" id="networkLoading">
+              <span class="ink-loader" aria-hidden="true"></span>
+              <span data-i18n="common.loading">墨迹未干……</span>
+            </div>
+          </div>
+          <p class="stage-note">
+            <span class="stage-note__mark" aria-hidden="true"></span>
+            <span data-i18n="network.stageNote">每簇花是一组时代—交游群体；线跨过空白，也跨过时间。</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey-band" aria-labelledby="journeyNetworkTitle">
+      <div class="shell journey-band__inner">
+        <div class="journey-band__copy reveal">
+          <p class="eyebrow" data-i18n="journey.networkEyebrow">下一站 · 墨宝展区</p>
+          <h2 id="journeyNetworkTitle" data-i18n="journey.networkTitle">从一树书家，走进五十件真迹</h2>
+          <p data-i18n="journey.networkLead">关系图里，谁被谁反复提起；墨宝展区里，笔迹与原帖就在眼前。两局墨戏，认得一笔，便去看它的来处。</p>
+        </div>
+        <a class="btn btn--primary btn--large journey-band__cta" href="gallery.html"><span data-i18n="journey.networkCta">进入墨宝展区</span><span class="btn__arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="siteFooter" class="site-footer"></footer>
+
+  <script defer src="assets/js/data-bundle.js"></script>
+  <script defer src="assets/js/i18n.js"></script>
+  <script defer src="assets/js/common.js"></script>
+  <script defer src="assets/vendor/d3.v7.min.js"></script>
+  <script defer src="assets/js/network.js"></script>
+</body>
+</html>
