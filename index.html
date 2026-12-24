@@ -35,7 +35,7 @@
                 </h1>
                 <p class="hero__lead" data-i18n="index.heroLead">二十五位书家，一百零七条述及，七簇交游。循一枝墨梅，读古人如何被彼此反复提起。</p>
                 <div class="hero__actions">
-                  <a class="btn btn--primary" id="heroStart" href="#choose">
+                  <a class="btn btn--primary" id="heroStart" href="#garden">
                     <span data-i18n="index.start">开始观展</span><span class="btn__arrow" aria-hidden="true">→</span>
                   </a>
                   <a class="text-link" href="#aboutName" data-i18n="index.aboutName">何谓“墨脉梅痕”</a>
@@ -83,7 +83,7 @@
       </div>
     </section>
 
-    <!-- 名字的来处：先解释策展概念，再进入毛笔选择 -->
+    <!-- 名字的来处 -->
     <section class="name-meaning" id="aboutName" aria-labelledby="nameMeaningTitle">
       <div class="shell name-meaning__inner">
         <div class="name-meaning__head reveal">
@@ -102,33 +102,6 @@
       </div>
     </section>
 
-    <!-- 四支拟人毛笔：选择后即成为全站光标与讲解员 -->
-    <section class="brush-select" id="choose" aria-labelledby="chooseTitle">
-      <div class="shell">
-        <div class="section-heading section-heading--split reveal">
-          <div>
-            <p class="eyebrow" data-i18n="index.chooseEyebrow">择笔 · 同行</p>
-            <h2 id="chooseTitle" data-i18n="index.chooseTitle">带一支毛笔，走进梅谱</h2>
-          </div>
-          <p class="section-lead" data-i18n="index.chooseLead">四支笔，四种笔性。它们只是你的引路者，不代言任何一位书家。</p>
-        </div>
-
-        <div class="brush-grid" id="brushGrid" role="radiogroup" aria-labelledby="chooseTitle"></div>
-        <noscript><p class="loading-line">请启用 JavaScript 以选择毛笔并进入展厅。</p></noscript>
-
-        <div class="brush-note reveal">
-          <span class="brush-note__mark" aria-hidden="true" data-i18n="index.brushNoteMark">注</span>
-          <p data-i18n="index.brushNote">毛笔只代表书体笔性，不关联特定书法家。</p>
-        </div>
-
-        <div class="start-row">
-          <p class="start-row__hint" id="selectionHint" aria-live="polite" data-i18n="index.selectionHint">请先从四支毛笔中，选一位同行者。</p>
-          <button class="btn btn--primary btn--begin" id="enterNetwork" type="button" disabled>
-            <span data-i18n="index.enter">开始观展</span><span class="btn__arrow" aria-hidden="true">→</span>
-          </button>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer id="siteFooter" class="site-footer"></footer>

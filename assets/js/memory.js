@@ -9,6 +9,8 @@
   var imageCache = new Map();
   var tinCache = new Map();
   var lastDrawOk = false;
+  var hasRenderedOnce = false;
+  var prewarmStarted = false;
   var HISTORY_KEY = "inkline.wallpaperHistory.v1";
   var HISTORY_LIMIT = 30;
   var historyRecords = [];
@@ -191,7 +193,13 @@
     if (!imageCache.has(src)) {
       imageCache.set(src, new Promise(function (resolve, reject) {
         var img = new Image();
-        img.onload = function () { resolve(img); };
+        img.decoding = "async";
+        img.onload = function () {
+          // Resolve after decoding so the canvas draw does not pay the decoder
+          // cost on the main thread at the moment a selection changes.
+          if (img.decode) img.decode().then(function () { resolve(img); }, function () { resolve(img); });
+          else resolve(img);
+        };
         img.onerror = function () { reject(new Error("Image failed: " + src)); };
         img.dataset.src = src;
         var mapped = window.location.protocol === "file:" && window.INK_FILE_IMAGES ? window.INK_FILE_IMAGES[src] : null;
@@ -202,22 +210,64 @@
   }
 
   function tintGlyph(img, ink) {
-    // 透明墨迹单字 -> 统一染成岁纸指定的墨色；结果缓存，避免每次换选项都重新着色。
+    // 透明墨迹单字 -> 染成岁纸指定的墨色，并把小幅投影一起烘焙进缓存。
+    // 旧版每次换选项都在 1080×2280 主画布上重算 shadowBlur，耗时明显。
     var key = (img.dataset.src || img.src || "") + "|" + ink;
     if (tinCache.has(key)) return tinCache.get(key);
+    var flat = document.createElement("canvas");
+    flat.width = img.naturalWidth;
+    flat.height = img.naturalHeight;
+    var fc = flat.getContext("2d");
+    fc.drawImage(img, 0, 0);
+    fc.globalCompositeOperation = "source-in";
+    fc.fillStyle = ink;
+    fc.fillRect(0, 0, flat.width, flat.height);
+    fc.globalCompositeOperation = "source-over";
+    var pad = 44;
     var canvas = document.createElement("canvas");
-    canvas.width = img.naturalWidth;
-    canvas.height = img.naturalHeight;
+    canvas.width = img.naturalWidth + pad * 2;
+    canvas.height = img.naturalHeight + pad * 2;
     var c = canvas.getContext("2d");
-    c.clearRect(0, 0, canvas.width, canvas.height);
-    c.drawImage(img, 0, 0);
-    c.globalCompositeOperation = "source-in";
-    c.fillStyle = ink;
-    c.fillRect(0, 0, canvas.width, canvas.height);
-    c.globalCompositeOperation = "source-over";
+    c.shadowColor = (ink === "#2A1C16" || ink === "#321E16" || ink === "#302019") ? "rgba(255,248,230,.28)" : "rgba(50,16,10,.28)";
+    c.shadowBlur = 24;
+    c.shadowOffsetY = 6;
+    c.drawImage(flat, pad, pad);
+    var tile = { canvas: canvas, pad: pad };
     if (tinCache.size >= 16) tinCache.clear();
-    tinCache.set(key, canvas);
-    return canvas;
+    tinCache.set(key, tile);
+    return tile;
+  }
+
+  function schedulePrewarm() {
+    if (prewarmStarted || !lib) return;
+    prewarmStarted = true;
+    var conn = navigator.connection;
+    if (conn && conn.saveData) return;
+    var first = !hasRenderedOnce;
+    if (first) return;
+    var jobs = [];
+    var seen = {};
+    function add(src) {
+      if (!src || seen[src] || imageCache.has(src)) return;
+      seen[src] = true;
+      jobs.push(src);
+    }
+    lib.backgrounds.forEach(function (bg) { add(bg.file); });
+    var all = window.innerWidth >= 760;
+    (all ? lib.styles : [currentStyle()]).forEach(function (st) {
+      if (!st) return;
+      st.artists.forEach(function (a) {
+        Object.keys(a.characters || {}).forEach(function (ch) { add(a.characters[ch]); });
+      });
+    });
+    function next() {
+      if (!jobs.length) return;
+      loadImage(jobs.shift()).catch(function () {}).then(function () {
+        window.setTimeout(next, 18);
+      });
+    }
+    if (window.requestIdleCallback) window.requestIdleCallback(next, { timeout: 1800 });
+    else window.setTimeout(next, 450);
   }
 
   async function drawWallpaper() {
@@ -225,6 +275,9 @@
     var seq = ++drawSeq;
     var kw = currentKeyword(), a = currentArtist(), st = currentStyle(), cfg = currentBg();
     if (!kw || !a || !st || !cfg) return;
+    var refreshing = hasRenderedOnce;
+    el.canvasFrame.classList.toggle("is-refreshing", refreshing);
+    el.canvasFrame.setAttribute("aria-busy", "true");
     el.canvasLoading.hidden = false;
     el.canvasLoading.classList.remove("is-error");
     el.canvasLoading.innerHTML = '<span class="ink-loader" aria-hidden="true"></span><span>' + Ink.esc(Ink.t("memory.loading")) + '</span>';
@@ -256,22 +309,30 @@
         var maxSide = cell * 0.94;
         var gs = Math.min(maxSide / img.naturalWidth, maxSide / img.naturalHeight);
         var gw = img.naturalWidth * gs, gh = img.naturalHeight * gs;
-        var tinted = tintGlyph(img, cfg.ink);
+        var tile = tintGlyph(img, cfg.ink);
         ctx.save();
         ctx.globalAlpha = 0.97;
-        ctx.shadowColor = (cfg.ink === "#2A1C16" || cfg.ink === "#321E16" || cfg.ink === "#302019") ? "rgba(255,248,230,.28)" : "rgba(50,16,10,.28)";
-        ctx.shadowBlur = 10; ctx.shadowOffsetY = 3;
-        ctx.drawImage(tinted, cx - gw / 2, cy - gh / 2, gw, gh);
+        // The shadow is already baked into the padded tile; draw the whole
+        // tile centred on the glyph's original frame, not on the padded image.
+        ctx.drawImage(tile.canvas,
+          cx - gw / 2 - tile.pad * gs, cy - gh / 2 - tile.pad * gs,
+          (img.naturalWidth + tile.pad * 2) * gs, (img.naturalHeight + tile.pad * 2) * gs);
         ctx.restore();
       }
 
       if (seq !== drawSeq) return;
       lastDrawOk = true;
+      hasRenderedOnce = true;
+      el.canvasFrame.classList.remove("is-refreshing");
+      el.canvasFrame.setAttribute("aria-busy", "false");
       el.canvasLoading.hidden = true;
       el.exportPng.disabled = false;
+      schedulePrewarm();
     } catch (err) {
       if (seq !== drawSeq) return;
       console.error(err);
+      el.canvasFrame.classList.remove("is-refreshing");
+      el.canvasFrame.setAttribute("aria-busy", "false");
       el.exportPng.disabled = true;
       el.canvasLoading.classList.add("is-error");
       el.canvasLoading.innerHTML = '<span>' + Ink.esc(Ink.t("memory.error")) + '</span>';
@@ -502,6 +563,7 @@
     el.previewPhrase = document.getElementById("previewPhrase");
     el.previewArtist = document.getElementById("previewArtist");
     el.canvas = document.getElementById("wallpaperCanvas");
+    el.canvasFrame = document.getElementById("canvasFrame");
     el.canvasLoading = document.getElementById("canvasLoading");
     el.exportPng = document.getElementById("exportPng");
     el.resetCreator = document.getElementById("resetCreator");

@@ -517,7 +517,7 @@
       introFilm.classList.remove("is-leaving");
       document.documentElement.classList.remove("intro-active");
       if (replayIntro) replayIntro.focus({ preventScroll: true });
-    }, 760);
+    }, 560);
   }
   function maybePlayIntro(force) {
     if (!introFilm || !introVideo) return Promise.resolve(false);
@@ -573,29 +573,31 @@
   }
   function playNetworkEntrance() {
     if (!nodeSel || reducedMotion) return;
-    nodeSel.style("opacity", 0);
+    // One opacity transition per layer, instead of 100+ per-link/per-branch
+    // transitions. The petals still bloom individually.
+    var nodeLayer = svgSel.select(".node-layer");
+    var linkLayer = svgSel.select(".link-layer");
+    var haloLayer = svgSel.select(".halo-layer");
+    var branchLayer = svgSel.select(".branch-layer");
+    nodeLayer.style("opacity", 0);
+    linkLayer.style("opacity", 0);
+    haloLayer.style("opacity", 0);
+    branchLayer.style("opacity", 0);
     nodeSel.select(".node__petal").each(function (d) {
       var petal = d3.select(this);
       var finalTransform = "rotate(" + d._rot + ") scale(" + petalScaleFn(d.degreeCentrality).toFixed(3) + ")";
       petal.attr("transform", "rotate(" + d._rot + ") scale(0)")
-        .transition().delay(190 + d.id * 12).duration(760).ease(d3.easeBackOut.overshoot(1.12))
+        .transition().delay(120 + d.id * 6).duration(600).ease(d3.easeBackOut.overshoot(1.08))
         .attr("transform", finalTransform);
     });
-    nodeSel.transition().delay(function (d) { return 150 + d.id * 12; }).duration(470)
-      .style("opacity", 1).on("end", function () { d3.select(this).style("opacity", null); });
-    linkSel.style("opacity", 0).transition().delay(620).duration(950)
-      .style("opacity", 1).on("end", function () { d3.select(this).style("opacity", null); });
-    svgSel.selectAll("path.branch, path.branch-fine").each(function (d, i) {
-      var path = d3.select(this);
-      var len = this.getTotalLength ? this.getTotalLength() : 0;
-      if (!len) return;
-      path.attr("stroke-dasharray", len + " " + len).attr("stroke-dashoffset", len)
-        .transition().delay(Math.min(520, i * 32)).duration(1100).ease(d3.easeCubicOut)
-        .attr("stroke-dashoffset", 0)
-        .on("end", function () { d3.select(this).attr("stroke-dasharray", null).attr("stroke-dashoffset", null); });
-    });
-    if (haloSel) haloSel.style("opacity", 0).transition().delay(100).duration(520)
-      .style("opacity", 1).on("end", function () { d3.select(this).style("opacity", null); });
+    branchLayer.transition().duration(380).style("opacity", 1)
+      .on("end", function () { d3.select(this).style("opacity", null); });
+    haloLayer.transition().delay(70).duration(380).style("opacity", 1)
+      .on("end", function () { d3.select(this).style("opacity", null); });
+    nodeLayer.transition().delay(150).duration(440).style("opacity", 1)
+      .on("end", function () { d3.select(this).style("opacity", null); });
+    linkLayer.transition().delay(420).duration(520).style("opacity", 1)
+      .on("end", function () { d3.select(this).style("opacity", null); });
   }
 
   async function init() {

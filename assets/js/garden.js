@@ -17,11 +17,36 @@
   var focusBeforeDossier = null;
   var pickFocusTimer = 0;
   var resizeRaf = 0;
+  var prefetchStarted = false;
   var els = {};
 
   function clamp01(v) { return v < -1 ? -1 : v > 1 ? 1 : v; }
   function px(v) { return v.toFixed(2) + "px"; }
   function deg(v) { return v.toFixed(2) + "deg"; }
+
+  function prefetchNetwork() {
+    if (location.protocol === "file:") return;
+    var conn = navigator.connection;
+    if (conn && (conn.saveData || /(^|-)2g$/.test(conn.effectiveType || ""))) return;
+    var jobs = [
+      ["network.html", "document"],
+      ["assets/vendor/d3.v7.min.js", "script"],
+      ["assets/js/network.js", "script"],
+      ["assets/js/map3d.js", "script"],
+      ["assets/img/plum-intro-poster.jpg", "image"]
+    ];
+    if (!reduced) jobs.push(["assets/video/plum-intro.mp4", "video"]);
+    ["m04", "m13", "m16", "m31", "m38", "m47"].forEach(function (id) {
+      jobs.push(["assets/thumb/" + id + ".jpg", "image"]);
+    });
+    jobs.forEach(function (job) {
+      var l = document.createElement("link");
+      l.rel = "prefetch";
+      l.as = job[1];
+      l.href = job[0];
+      document.head.appendChild(l);
+    });
+  }
 
   function measureStage() {
     var rect = els.viewport.getBoundingClientRect();
@@ -151,13 +176,9 @@
   function enterNetworkAfterPick() {
     if (!currentId || state === "leaving") return;
     state = "leaving";
-    var card = document.querySelector('.brush-card[data-brush="' + currentId + '"]');
-    if (card) card.click();
-    window.setTimeout(function () {
-      var enter = document.getElementById("enterNetwork");
-      if (enter && !enter.disabled) enter.click();
-      else window.location.href = "network.html";
-    }, 160);
+    Ink.setBrush(currentId);
+    if (window.InkJourney) window.InkJourney.beginNetwork();
+    window.location.href = "network.html";
   }
 
   function finishZoom() {
@@ -180,11 +201,36 @@
     }, 500);
   }
 
+  function openPickNow() {
+    if (state !== "wide") return false;
+    window.clearTimeout(pickFocusTimer);
+    window.clearTimeout(zoomTimer);
+    state = "zooming";
+    if (!prefetchStarted) {
+      prefetchStarted = true;
+      window.setTimeout(prefetchNetwork, 120);
+    }
+    els.hero.classList.remove("is-asking");
+    els.hero.classList.add("is-zoomed");
+    els.viewport.setAttribute("aria-busy", "true");
+    els.camera.style.transition = "none";
+    setCamera(false);
+    zoomTimer = window.setTimeout(function () {
+      els.camera.style.transition = "";
+      finishZoom();
+    }, 30);
+    return true;
+  }
+
   function startZoom() {
     if (state !== "wide") return false;
     window.clearTimeout(pickFocusTimer);
     window.clearTimeout(zoomTimer);
     state = "zooming";
+    if (!prefetchStarted) {
+      prefetchStarted = true;
+      window.setTimeout(prefetchNetwork, 120);
+    }
     els.hero.classList.remove("is-asking");
     els.hero.classList.add("is-zoomed");
     els.viewport.setAttribute("aria-busy", "true");
@@ -548,9 +594,11 @@
       }
     });
 
-    // Re-use the original full brush-card grid below the scene for 3D hover.
-    var grid = document.getElementById("brushGrid");
-    if (grid) bindCardTilt(grid, ".brush-card", true, "tilt-x", "tilt-y");
+    // Header / footer links point at index.html#garden: open straight at the
+    // pen pot instead of making the visitor watch the whole camera move again.
+    if (location.hash === "#garden") {
+      window.setTimeout(function () { if (state === "wide") openPickNow(); }, 80);
+    }
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
