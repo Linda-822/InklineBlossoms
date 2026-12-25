@@ -110,7 +110,7 @@
       return [
         '<button class="garden__brush" type="button" data-garden-brush="' + Ink.esc(b.id) + '"',
         ' style="--accent:' + Ink.esc(b.color) + ';--tint:' + Ink.esc(b.tint) + '"',
-        ' aria-label="' + Ink.esc(Ink.t("index.brushAria", { name: name, title: title })) + '" aria-haspopup="dialog">',
+        ' aria-label="' + Ink.esc(Ink.t("index.brushAria", { name: name, title: title })) + '">',
         '<span class="garden__brushart"><img src="' + Ink.esc(b.image) + '" width="360" height="360" loading="lazy" alt=""></span>',
         '<span class="garden__brushword"><span class="garden__brushname">' + Ink.esc(name) + '</span>',
         '<span class="garden__brushen">' + Ink.esc(en) + '</span>',
@@ -173,8 +173,10 @@
     if (back) back.focus({ preventScroll: true });
   }
 
-  function enterNetworkAfterPick() {
-    if (!currentId || state === "leaving") return;
+  function enterNetworkAfterPick(id) {
+    if (state === "leaving") return;
+    if (id) currentId = id;
+    if (!currentId) return;
     state = "leaving";
     Ink.setBrush(currentId);
     if (window.InkJourney) window.InkJourney.beginNetwork();
@@ -522,7 +524,7 @@
     if (!els.brushRow) return;
     els.brushRow.addEventListener("click", function (e) {
       var b = e.target.closest("[data-garden-brush]");
-      if (b) openDossier(b.getAttribute("data-garden-brush"));
+      if (b) enterNetworkAfterPick(b.getAttribute("data-garden-brush"));
     });
     bindCardTilt(els.brushRow, ".garden__brush", false, "bg-rx", "bg-ry");
   }
@@ -566,7 +568,6 @@
 
     measureStage();
     els.hero.querySelector("[data-garden-close]").addEventListener("click", closeDossier);
-    els.hero.querySelector("[data-garden-confirm]").addEventListener("click", enterNetworkAfterPick);
     var replayBtn = els.hero.querySelector("[data-garden-replay]");
     if (replayBtn) replayBtn.addEventListener("click", replay);
     bindDossierKeys();
